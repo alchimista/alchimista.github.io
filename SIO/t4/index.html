@@ -461,7 +461,7 @@
 
       </div>
       <div class=footer>
-        <p>&copy; Copyright 2025 Alchimista.
+        <p>&copy; Copyright <span id="year">2026</span> Alchimista.
         <p>
           Content licensed under the Creative Commons
           attribution-noncommercial-sharealike License.
@@ -515,5 +515,8 @@
 
 </div>      </div>
     </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
