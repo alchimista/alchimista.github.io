@@ -1,0 +1,169 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset=utf-8>
+    
+    <title>Tutorial de pywikipediabot - II | Bits & Bots</title>
+    <link rel="stylesheet" href="/static/new_style.css" type="text/css">
+    <link href="/feed.atom" rel="alternate" title="André Barbosa" type="application/atom+xml">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta property="title" content="Tutorial de pywikipediabot - II | Bits & Bots">
+    <meta property="og:title" content="Tutorial de pywikipediabot - II | Bits & Bots">
+    <meta name="twitter:site" content="@alchimista">
+
+    
+  </head>
+  <body>
+    <div class=container>
+      <div class=header>
+        <a href="/"><b>Alchimista</b></a>
+      </div>
+      <div class=navigation>
+        <ul>
+          <li><a href="/blog/">blog</a>
+          <li><a href="/projetos/">projects</a>
+          <li><a href="/sobre/">about</a>
+        </ul>
+      </div>
+      <div class=body>
+        
+  <h1 class="title">Tutorial de pywikipediabot - II</h1>
+
+  <p class="date">Alchimista - Wednesday, September 19, 2012</p>
+
+  <div class="body"><p>No <a href="http://bitsebots.blogs.sapo.pt/1939.html">primeiro post</a> vimos como de uma forma básica se pode obter o conteúdo de uma página. Infelizmente, na sua utilização tradicional, os bots são utilizados para edições massiças, ou então para obter informação de um grande número de páginas pelo que o script anterior não nos seve, então vamos interagir com categorias. Há um pormenor importante a realçar: caso se trate de obter informação de um grande número de páginas, é extremamente aconselhado usar dumps, que podem ser obtidos em <a href="http://dumps.wikimedia.org/">http://dumps.wikimedia.org/</a>,por exemplo. Mais informação pode ser obtida em <a href="http://meta.wikimedia.org/wiki/Data_dumps">Meta:Data dumps</a>.</p>
+<p> </p>
+<p>No script seguinte, contaremos os artigos de uma categoria. Obteremos o título dos artigos, e contaremos os elementos. Relativamente ao script do primeiro post, o código ficará dentro de uma definição ( def main()) para tirar-mos vantagem do wikipedia.stopme(), que basicamente informa o servidor de que o script fez o seu trabalho, interrompendo a ligação.</p>
+<p> </p>
+<p> </p>
+<pre><code class="lang-python">#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+#
+#      
+#      (C) 2012 Alchimista &lt;alchimistawp@gmail.com&gt;
+#        
+#       Distributed under the terms of the GNU GPL license.
+
+import sys, os
+
+import wikipedia
+import catlib
+import pagegenerators
+
+def main():
+    &#39;&#39;&#39; Esta é a def onde o nosso script vai estar &#39;&#39;&#39;
+
+    site = wikipedia.Site(&quot;pt&quot;, &quot;wikipedia&quot;) # definimos que o site é a pt.wp
+
+    &#39;&#39;&#39;De seguida, definimos a categoria Ambiente
+     e obtemos a listagem dos títulos dos artigos.
+     Na demonstração o código está por extenso para
+     mais fácil percepção, na prática, bastaria
+     pages = catlib.Category(site, u&quot;Ambiente&quot;).articles()
+     para se obter a listagem     
+    &#39;&#39;&#39;
+    cat = catlib.Category(site, u&quot;Ambiente&quot;) # Aqui definimos a categoria Ambiente. 
+    catList = cat.articlesList()
+
+
+    &#39;&#39;&#39;Agora que temos uma listagem,
+     e antes de contar os elementos,
+     vamos ver os títulos que constam na catList.
+
+     Esta abordagem serve bem para ilustrar este exemplo,
+     caso fosse para interagir directamente com os artigos,
+     como veremos noutro post, há abordagens mais eficientes.
+
+     O primeiro print, ou seja, no caso o objecto page,
+     é um objecto python, enquanto que o segundo print,
+     o do page.title(), já tem o formato de unicode.
+    &#39;&#39;&#39;
+
+    for page in catList:
+        print u&quot;página (objecto):&quot;, page
+        print u&quot;Título da página: &quot;, page.title() # mostra o título do artigo
+
+
+    &#39;&#39;&#39; Por fim, fazemos a contagem dos artigos &#39;&#39;&#39;
+
+    print u&quot;\n Nº de artigos na categoria: &quot;, len(catList)
+
+if __name__ == &quot;__main__&quot;:
+    try:
+        main()
+    finally:
+        wikipedia.stopme()
+</code></pre>
+<p><a href="https://github.com/alchimista/pywikipedia-tutorial">https://github.com/alchimista/pywikipedia-tutorial</a></p>
+</div>
+
+  
+    <p class="tags">
+      
+        <a class="tag" href="../tag/planet/">#planet</a>
+      
+        <a class="tag" href="../tag/python/">#python</a>
+      
+        <a class="tag" href="../tag/bots/">#bots</a>
+      
+        <a class="tag" href="../tag/tutorial pywikipedia/">#tutorial pywikipedia</a>
+      
+        <a class="tag" href="../tag/pywikipedia/">#pywikipedia</a>
+      
+    </p>
+  
+
+      </div>
+      <div class=footer>
+        <p>&copy; Copyright <span id="year">2026</span> Alchimista.</p>
+        <p>
+          Content licensed under the
+          <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">
+            Creative Commons Attribution-NonCommercial-ShareAlike 4.0 License
+          </a>.
+        </p>
+        <div class="social-links social-right">
+          <a href="https://www.linkedin.com/in/andr%C3%A9-barbosa-b20a439/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-14h4v2" />
+              <rect x="2" y="9" width="4" height="14" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+
+          <a href="https://ciberlandia.pt/@Barbosa" target="_blank" rel="me noopener" aria-label="Mastodon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2c5 0 9 1 9 6v5c0 5-4 9-9 9s-9-4-9-9v-5c0-5 4-6 9-6z" />
+              <path d="M8 10v3m8-3v3m-4-3v3" stroke-linecap="round" />
+            </svg>
+          </a>
+
+          <a href="https://github.com/alchimista" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2a10 10 0 0 0-3 19c.5.1.7-.2.7-.5v-2c-3 .7-3.6-1.5-3.6-1.5-.5-1.2-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .8a2 2 0 0 1 .6-1.3c-2.4-.3-5-1.2-5-5.4a4.2 4.2 0 0 1 1.1-3c-.1-.3-.5-1.5.1-3 0 0 .9-.3 3 1a10.3 10.3 0 0 1 5.4 0c2.1-1.3 3-1 3-1 .6 1.5.2 2.7.1 3a4.2 4.2 0 0 1 1.1 3c0 4.2-2.6 5.1-5 5.4a2.2 2.2 0 0 1 .6 1.6v2.4c0 .3.2.6.7.5A10 10 0 0 0 12 2z" />
+            </svg>
+          </a>
+
+          <a href="https://gitlab.wikimedia.org/alchimista" target="_blank" rel="noopener" aria-label="GitLab">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22l10-7-4-12-3 8h-6l-3-8-4 12z" />
+            </svg>
+          </a>
+
+          <a href="https://pt.wikipedia.org/wiki/Usu%C3%A1rio:Alchimista" target="_blank" rel="noopener" aria-label="Wikipedia">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="10" r="7" />
+              <path d="M8 4l1.5 1.5" />
+              <path d="M12 3.5v2" />
+              <path d="M15 4l1.5 1.5" />
+              <path d="M7 10l2 7l4-5l8 5l2-8" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

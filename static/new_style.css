@@ -678,3 +678,19 @@ img {
 .task-list li {
   margin-bottom: 0.5rem;
 }
+
+.tag {
+	display: inline-block;
+	font-size: 0.85rem;
+	color: #555;
+	background: #f0f0f0;
+	padding: 0.1rem 0.55rem;
+	border-radius: 999px;
+	margin-left: 0.25rem;
+	text-decoration: none;
+}
+
+.tag:hover {
+	background: #8F4B5D;
+	color: #fff;
+}
