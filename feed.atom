@@ -1,0 +1,1162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Bits &amp; Bots</title><link href="https://alchimista.pt/blog/" rel="alternate"/><link href="https://alchimista.pt/feed.atom" rel="self"/><id>urn:uuid:d2f31450-8696-3950-b65b-234d6309dc31</id><updated>2025-12-01T00:00:00Z</updated><author><name/></author><entry><title>Open Access to Cultural Heritage: A Guide for Institutions</title><link href="https://alchimista.pt/blog/open-access-to-cultural-heritage-a-guide-for-institutions/" rel="alternate"/><updated>2025-12-01T00:00:00Z</updated><author><name>André Barbosa</name></author><id>urn:uuid:be3fdaba-e665-399b-9288-9f9a77ed9ca3</id><content type="html">&lt;div class="cc-collections-guide"&gt;
+
+&lt;div class="intro-section"&gt;
+  &lt;p&gt;&lt;strong&gt;Understanding open access to cultural heritage is essential for institutions that want to move from “closed collections” to true open culture.&lt;/strong&gt;&lt;/p&gt;
+  &lt;p&gt;This guide will help you understand:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;What “open access to cultural heritage” means in practice&lt;/li&gt;
+    &lt;li&gt;Which Creative Commons tools and licenses are most appropriate&lt;/li&gt;
+    &lt;li&gt;The main benefits and challenges of opening collections&lt;/li&gt;
+    &lt;li&gt;Key steps to release collections responsibly&lt;/li&gt;
+    &lt;li&gt;Real-world examples from leading open access institutions&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;h2 class="section-title"&gt;What Is Open Access to Cultural Heritage?&lt;/h2&gt;&lt;div class="definition"&gt;
+  &lt;p&gt;&lt;strong&gt;Open access to cultural heritage&lt;/strong&gt; means that anyone can freely access, use, and reuse digitized heritage materials online, with at most requirements for attribution and maintaining openness.&lt;/p&gt;
+&lt;/div&gt;&lt;div class="content-box"&gt;
+  &lt;h4&gt;Key Characteristics&lt;/h4&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Materials are available online, easy to find, and free of charge for users.&lt;/li&gt;
+    &lt;li&gt;Digital files and metadata are in formats that support download, reuse, and interoperability.&lt;/li&gt;
+    &lt;li&gt;Rights information is clear, using public domain tools or open CC licenses that allow reuse.&lt;/li&gt;
+    &lt;li&gt;Reusers can copy, share, and adapt materials without asking for extra permission (beyond license terms).&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;h3 class="subsection-title"&gt;What Counts as Open Access?&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Yes:&lt;/strong&gt; High‑resolution images of public domain works under CC0 or Public Domain Mark, with open metadata and bulk download options.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Sometimes:&lt;/strong&gt; CC BY or CC BY-SA collections that allow broad reuse but still require attribution or ShareAlike.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Not really:&lt;/strong&gt; Low‑res previews behind paywalls, “all rights reserved” reproductions, or unclear terms that block reuse.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 class="section-title"&gt;Licenses and Tools for Open Culture&lt;/h2&gt;
+
+&lt;div class="important-note"&gt;
+  &lt;p&gt;&lt;strong&gt;Goal:&lt;/strong&gt; Avoid re‑closing what is already part of the commons. For public domain heritage, use tools that keep it open instead of adding new restrictions.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;h3 class="subsection-title"&gt;Public Domain Tools&lt;/h3&gt;&lt;div class="content-box"&gt;
+  &lt;h4&gt;CC0 (Public Domain Dedication)&lt;/h4&gt;
+  &lt;p class="cc-icon-row"&gt;
+    &lt;img src="https://licensebuttons.net/p/zero/1.0/88x31.png" alt="CC0 icon"&gt;
+  &lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Waives rights to the extent possible, placing reproductions and data in the public domain.&lt;/li&gt;
+    &lt;li&gt;Used by institutions like the Smithsonian and The Met for millions of collection images and datasets.&lt;/li&gt;
+    &lt;li&gt;Best choice for digitized public domain works and collection metadata when the institution holds rights.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;div class="content-box"&gt;
+  &lt;h4&gt;Public Domain Mark (PDM)&lt;/h4&gt;
+  &lt;p class="cc-icon-row"&gt;
+    &lt;img src="https://licensebuttons.net/p/mark/1.0/88x31.png" alt="Public Domain Mark icon"&gt;
+  &lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Signals that a work is already free of known copyright (e.g., term expired, never protected).&lt;/li&gt;
+    &lt;li&gt;Does not create new rights, just clarifies that the work is in the public domain.&lt;/li&gt;
+    &lt;li&gt;Useful for very old works where the institution wants to mark, not license.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;h3 class="subsection-title"&gt;Open Creative Commons Licenses&lt;/h3&gt;&lt;div class="content-box"&gt;
+  &lt;h4&gt;CC BY (Attribution)&lt;/h4&gt;
+  &lt;p class="cc-icon-row"&gt;
+    &lt;img src="https://licensebuttons.net/l/by/4.0/88x31.png" alt="CC BY 4.0 icon"&gt;
+  &lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Allows reuse, remix, and commercial use, as long as proper attribution is given.&lt;/li&gt;
+    &lt;li&gt;Often used when institutions want recognition for digitization or curatorial work.&lt;/li&gt;
+    &lt;li&gt;Recommended for original content where full public domain dedication is not appropriate.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;div class="content-box"&gt;
+  &lt;h4&gt;CC BY-SA (Attribution–ShareAlike)&lt;/h4&gt;
+  &lt;p class="cc-icon-row"&gt;
+    &lt;img src="https://licensebuttons.net/l/by-sa/4.0/88x31.png" alt="CC BY-SA 4.0 icon"&gt;
+  &lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Requires attribution and that adaptations are released under the same or compatible license.&lt;/li&gt;
+    &lt;li&gt;Ensures that derivatives remain open, which can be attractive for community‑driven projects.&lt;/li&gt;
+    &lt;li&gt;Less flexible when mixing with content under other licenses because of ShareAlike constraints.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;div class="critical-note"&gt;
+  &lt;p&gt;&lt;strong&gt;Use with caution for heritage:&lt;/strong&gt; CC BY-NC and CC BY-ND significantly limit reuse and are generally not recommended as defaults for digitized cultural heritage, because they block many educational, research, and creative uses.&lt;/p&gt;
+&lt;/div&gt;&lt;h2 class="section-title"&gt;Benefits vs. Challenges of Open Access&lt;/h2&gt;&lt;table class="comparison-table"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Aspect&lt;/th&gt;
+      &lt;th&gt;Benefits of Open Access&lt;/th&gt;
+      &lt;th&gt;Challenges of Open Access&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Access &amp;amp; Equity&lt;/td&gt;
+      &lt;td&gt;Removes unfair barriers so people everywhere can connect with heritage, regardless of location or income.&lt;/td&gt;
+      &lt;td&gt;Requires investment in digitization, description, and platforms to reach under‑served audiences.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Reuse &amp;amp; Innovation&lt;/td&gt;
+      &lt;td&gt;Enables creative, educational, and scientific reuse that supports vibrant societies and new knowledge.&lt;/td&gt;
+      &lt;td&gt;Raises concerns about misuse, misinterpretation, or low‑quality derivatives if context is weak.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Institutional Mission&lt;/td&gt;
+      &lt;td&gt;Aligns with the dual mission of preserving heritage and enabling public use for the common good.&lt;/td&gt;
+      &lt;td&gt;May disrupt existing business models based on licensing or paid image services.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Visibility&lt;/td&gt;
+      &lt;td&gt;Increases global visibility through search engines, aggregators, and open data platforms.&lt;/td&gt;
+      &lt;td&gt;Demands consistent branding, metadata quality, and rights statements across many channels.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Preservation&lt;/td&gt;
+      &lt;td&gt;Distributed copies and reuse can support resilience of heritage in case of local loss or damage.&lt;/td&gt;
+      &lt;td&gt;Still needs robust in‑house digital preservation strategies and infrastructure.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Ethics &amp;amp; Sensitivity&lt;/td&gt;
+      &lt;td&gt;Openness can surface marginalized histories and support more inclusive storytelling.&lt;/td&gt;
+      &lt;td&gt;Some materials (e.g. Indigenous heritage, sensitive archives) require restrictions and community consent.&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;&lt;h2 class="section-title"&gt;Key Steps When Releasing Collections&lt;/h2&gt;&lt;p&gt;&lt;h3 class="subsection-title"&gt;1. Map Rights and Content Types&lt;/h3&gt;&lt;/p&gt;
+&lt;div class="content-box"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Identify public domain works, in‑copyright works owned by the institution, and third‑party or orphan works.&lt;/li&gt;
+    &lt;li&gt;Separate what can be fully open (CC0/PDM) from what needs more careful handling or restricted access.&lt;/li&gt;
+    &lt;li&gt;Document decisions and rationales so future staff understand why specific choices were made.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;p&gt;&lt;h3 class="subsection-title"&gt;2. Choose the Right Legal Tools&lt;/h3&gt;&lt;/p&gt;
+&lt;div class="content-box"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Use &lt;strong&gt;PDM&lt;/strong&gt; for works clearly in the public domain.&lt;/li&gt;
+    &lt;li&gt;Use &lt;strong&gt;CC0&lt;/strong&gt; for reproductions and data when the institution can waive rights and wants maximum reuse.&lt;/li&gt;
+    &lt;li&gt;Use &lt;strong&gt;CC BY&lt;/strong&gt; or &lt;strong&gt;CC BY-SA&lt;/strong&gt; for original content that should remain open but still credits the institution.&lt;/li&gt;
+    &lt;li&gt;Avoid adding NC/ND to public domain reproductions, to prevent “copyfraud” and unnecessary enclosure.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;p&gt;&lt;h3 class="subsection-title"&gt;3. Build Technical and Metadata Foundations&lt;/h3&gt;&lt;/p&gt;
+&lt;div class="content-box"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Provide high‑quality, downloadable files (not just small previews) in sustainable formats.&lt;/li&gt;
+    &lt;li&gt;Create rich, structured metadata and release it under CC0 to support aggregation and research.&lt;/li&gt;
+    &lt;li&gt;Offer API or bulk access where possible so developers and researchers can work at scale.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;p&gt;&lt;h3 class="subsection-title"&gt;4. Engage Communities and Address Sensitivity&lt;/h3&gt;&lt;/p&gt;
+&lt;div class="content-box"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Consult with communities connected to the heritage, especially around sensitive or contested material.&lt;/li&gt;
+    &lt;li&gt;Use rights and access frameworks that allow for ethical restrictions where needed, even when copyright would permit openness.&lt;/li&gt;
+    &lt;li&gt;Invite feedback and co‑curation to improve descriptions, translations, and contextual information.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;p&gt;&lt;h3 class="subsection-title"&gt;5. Communicate Policy and Support Reuse&lt;/h3&gt;&lt;/p&gt;
+&lt;div class="content-box"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Publish a clear open access policy that explains scope, tools (CC0, PDM, CC BY), and any exclusions.&lt;/li&gt;
+    &lt;li&gt;Provide examples and guidelines that show users how to attribute and reuse materials responsibly.&lt;/li&gt;
+    &lt;li&gt;Track impact stories and reuse cases to demonstrate value internally and to funders.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;h2 class="section-title"&gt;Institutions Leading Open Access&lt;/h2&gt;&lt;div class="collection-grid"&gt;
+  &lt;div class="collection-item"&gt;
+    &lt;h3&gt;Rijksmuseum (Netherlands)&lt;/h3&gt;
+    &lt;p&gt;The Rijksmuseum uses open tools to release high‑quality images of public domain works and collection data, and has become a reference case for open GLAM practice.&lt;/p&gt;
+    &lt;div class="attribution"&gt;
+      &lt;a href="https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-launches-collection-online" target="_blank" rel="noopener"&gt;Rijksmuseum launches Collection Online&lt;/a&gt;.&lt;br&gt;
+      &lt;a href="https://data.rijksmuseum.nl/policy" target="_blank" rel="noopener"&gt;Rijksmuseum Data policy&lt;/a&gt;.
+    &lt;/div&gt;
+  &lt;/div&gt;&lt;div class="collection-item"&gt;
+    &lt;h3&gt;Smithsonian Institution (USA)&lt;/h3&gt;
+    &lt;p&gt;Through &lt;em&gt;Smithsonian Open Access&lt;/em&gt;, the institution released millions of 2D and 3D images plus metadata under public-domain‑equivalent terms, encouraging reuse and creative experimentation.&lt;/p&gt;
+    &lt;div class="attribution"&gt;
+      &lt;a href="https://www.si.edu/openaccess" target="_blank" rel="noopener"&gt;Smithsonian Open Access Portal&lt;/a&gt;.
+    &lt;/div&gt;
+  &lt;/div&gt;&lt;div class="collection-item"&gt;
+    &lt;h3&gt;Metropolitan Museum of Art (USA)&lt;/h3&gt;
+    &lt;p&gt;The Met’s Open Access policy makes images of public domain works and basic collection data freely reusable, supporting both educational and commercial projects without additional permission.&lt;/p&gt;
+    &lt;div class="attribution"&gt;
+      &lt;a href="https://www.metmuseum.org/pt/hubs/open-access" target="_blank" rel="noopener"&gt;Open Access at The Met&lt;/a&gt;.&lt;br&gt;
+      &lt;a href="https://www.metmuseum.org/policies/image-resources" target="_blank" rel="noopener"&gt;The Met - Image and Data Resources&lt;/a&gt;.
+    &lt;/div&gt;
+  &lt;/div&gt;&lt;div class="collection-item"&gt;
+    &lt;h3&gt;Europeana&lt;/h3&gt;
+    &lt;p&gt;Europeana aggregates digital cultural heritage from thousands of European institutions, promoting open metadata, standardized rights statements, and best practices for digital openness.&lt;/p&gt;
+    &lt;div class="attribution"&gt;
+      &lt;a href="https://www.europeana.eu/en/share-your-collections" target="_blank" rel="noopener"&gt;Share your collections on Europeana&lt;/a&gt;.&lt;br&gt;
+      &lt;a href="https://pro.europeana.eu/discover-the-data/2025" target="_blank" rel="noopener"&gt;Europeana 2025&lt;/a&gt;.
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;&lt;h2 class="section-title"&gt;From Closed Collections to Open Culture&lt;/h2&gt;&lt;div class="content-box"&gt;
+  &lt;h4&gt;Practical Starting Points&lt;/h4&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Begin with a pilot set of clearly public domain works and release them with CC0 and high‑quality metadata.&lt;/li&gt;
+    &lt;li&gt;Align open access with institutional mission statements and strategic plans rather than treating it as a side project.&lt;/li&gt;
+    &lt;li&gt;Join networks and initiatives focused on open GLAM to learn from peers and share your own experiences.&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;div class="footer-license"&gt;
+  &lt;h3&gt;License for This Blog Post&lt;/h3&gt;
+  &lt;p&gt;&lt;strong&gt;"Open Access to Cultural Heritage: A Guide for Institutions"&lt;/strong&gt;, created in 2025 by André Barbosa is licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)&lt;/a&gt;.&lt;/p&gt;
+  &lt;div class="license-badge"&gt;CC BY-SA 4.0&lt;/div&gt;
+  &lt;p class="footer-lead"&gt;&lt;strong&gt;You are free to:&lt;/strong&gt;&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Share — copy and redistribute the material in any medium or format&lt;/li&gt;
+    &lt;li&gt;Adapt — remix, transform, and build upon the material for any purpose, even commercially&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p class="footer-lead"&gt;&lt;strong&gt;Under the following terms:&lt;/strong&gt;&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made&lt;/li&gt;
+    &lt;li&gt;ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt; Content adapted from &lt;a href="https://creativecommons.org/course/cc-cert-edu/" target="_blank" rel="noopener"&gt;Creative Commons Certificate for Open Culture&lt;/a&gt; by Creative Commons, licensed under CC BY 4.0.&lt;/p&gt;
+  &lt;p class="footer-lead"&gt;To view a copy of this license, visit: &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;https://creativecommons.org/licenses/by-sa/4.0/&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&amp;lt;/div&amp;gt;&lt;/p&gt;
+</content></entry><entry><title>Understanding CC Licenses: Collections vs. Remixes</title><link href="https://alchimista.pt/blog/understanding-cc-licenses-collections-vs-remixes/" rel="alternate"/><updated>2025-11-23T00:00:00Z</updated><author><name>André Barbosa</name></author><id>urn:uuid:2db66cac-c905-334c-aad9-219fd7a173e6</id><content type="html">&lt;div class="cc-collections-guide"&gt;
+
+&lt;div class="intro-section"&gt;
+  &lt;p&gt;&lt;strong&gt;Understanding the difference between collections and remixes is essential when working with Creative Commons licensed content.&lt;/strong&gt;&lt;/p&gt;
+  &lt;p&gt;This guide will help you understand:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;What collections are and how to license them properly&lt;/li&gt;
+    &lt;li&gt;What remixes and adaptations are and their licensing requirements&lt;/li&gt;
+    &lt;li&gt;Practical examples with real CC-licensed content from Porto&lt;/li&gt;
+    &lt;li&gt;How to properly attribute works in both scenarios&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;h2 class="section-title"&gt;What is a Collection?&lt;/h2&gt;&lt;div class="definition"&gt;
+  &lt;p&gt;A &lt;strong&gt;collection&lt;/strong&gt; is a gathering of separate, independent works that remain distinct and unmodified. Think of it as a playlist, anthology, or gallery where each item maintains its individual identity.&lt;/p&gt;
+&lt;/div&gt;&lt;div class="content-box"&gt;
+  &lt;h4&gt;Key Characteristics&lt;/h4&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Works maintain their individual identity and integrity&lt;/li&gt;
+    &lt;li&gt;No creative adaptation or transformation occurs&lt;/li&gt;
+    &lt;li&gt;Works can be easily separated from the collection&lt;/li&gt;
+    &lt;li&gt;Like organizing books on a shelf, each book remains unchanged and complete&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;h3 class="subsection-title"&gt;Common Examples&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photo galleries or exhibitions&lt;/strong&gt; — Curated sets of images displayed together&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Music playlists&lt;/strong&gt; — Songs arranged in a specific order&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Curated resource lists&lt;/strong&gt; — Educational materials organized by topic&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Educational content packages&lt;/strong&gt; — Multiple learning resources bundled together&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Anthology publications&lt;/strong&gt; — Multiple writings by different authors&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 class="section-title"&gt;Licensing Considerations for Collections&lt;/h2&gt;
+
+&lt;div class="important-note"&gt;
+  &lt;p&gt;&lt;strong&gt;Important:&lt;/strong&gt; Each work in a collection keeps its original license. You cannot change the license of the individual works, you can only license the collection itself (the selection and arrangement).&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;h3 class="subsection-title"&gt;What You Must Do&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Provide proper attribution&lt;/strong&gt; for each work included, following the original license requirements&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Respect all license conditions&lt;/strong&gt; (NC, ND, SA) of each individual work&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Choose your own license&lt;/strong&gt; for the collection itself (the creative act of selection and arrangement)&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Clearly distinguish&lt;/strong&gt; between licenses for individual works and the collection as a whole&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Maintain original licenses&lt;/strong&gt; — Don't misrepresent or alter the licensing of included works&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;div class="content-box"&gt;
+  &lt;p&gt;&lt;strong&gt;Example:&lt;/strong&gt; If you create a photo collection, Photo A might be CC BY, and Photo B might be CC BY-SA. Each photo maintains its original license. However, your creative selection and arrangement of these photos can be licensed separately, perhaps as CC BY-SA for the collection itself.&lt;/p&gt;
+  &lt;p&gt;&lt;strong&gt;Important note:&lt;/strong&gt; If your collection includes at least one NC-licensed work, you must ensure that the collection as a whole is not offered for commercial use; and so your collection license therefore also needs to be noncommercial.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;h2 class="section-title"&gt;What is a Remix or Adaptation?&lt;/h2&gt;
+
+&lt;div class="definition"&gt;
+  &lt;p&gt;A &lt;strong&gt;remix, adaptation, or derivative work&lt;/strong&gt; is created when you modify, transform, or build upon existing work in a creative way. The original work becomes part of something new through creative transformation.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class="content-box"&gt;
+  &lt;h4&gt;Key Characteristics&lt;/h4&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Original work is modified or transformed in some way&lt;/li&gt;
+    &lt;li&gt;Creative changes are made to the source material&lt;/li&gt;
+    &lt;li&gt;New creative expression is added or original is altered&lt;/li&gt;
+    &lt;li&gt;Like making a smoothie—individual ingredients are blended together into something new&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;h3 class="subsection-title"&gt;Common Examples&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Translations&lt;/strong&gt; — Converting text from one language to another&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Music mashups&lt;/strong&gt; — Combining elements from two or more songs&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Image editing&lt;/strong&gt; — Cropping, adjusting colors, adding filters or effects&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Literary adaptations&lt;/strong&gt; — Converting a story into a screenplay or different medium&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Modified graphics&lt;/strong&gt; — Changing elements of an illustration or design&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Video edits&lt;/strong&gt; — Cutting, rearranging, or enhancing video content&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Annotated versions&lt;/strong&gt; — Adding commentary or notes to original text&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 class="section-title"&gt;Licensing Considerations for Remixes&lt;/h2&gt;
+
+&lt;div class="critical-note"&gt;
+  &lt;p&gt;&lt;strong&gt;Critical Restriction:&lt;/strong&gt; You can only create remixes from works that don't have the "ND" (NoDerivatives) restriction. If a work is licensed with ND (like CC BY-ND or CC BY-NC-ND), you cannot modify it at all, you can only use it as-is.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;h3 class="subsection-title"&gt;ShareAlike Requirement&lt;/h3&gt;
+&lt;div class="important-note"&gt;
+  &lt;p&gt;If the original work has an SA license, your remix must use the same or a compatible license. This ensures that adaptations remain as open as the original.&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;CC BY-SA → CC BY-SA:&lt;/strong&gt; Must use CC BY-SA for your remix&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;CC BY-NC-SA → CC BY-NC-SA:&lt;/strong&gt; Must use CC BY-NC-SA for your remix&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Cannot mix incompatible SA licenses&lt;/strong&gt; — See compatibility chart below&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;h3 class="subsection-title"&gt;Attribution Requirements&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Credit the original creator(s)&lt;/strong&gt; with their name or username&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Indicate what changes you made&lt;/strong&gt; — Be specific about modifications&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Link to the original work&lt;/strong&gt; and its license&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Make clear your version is a modification&lt;/strong&gt; — Don't imply endorsement by original creator&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Provide a link to your new license&lt;/strong&gt; if different from original&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 class="section-title"&gt;Example: Porto Bridges Collection&lt;/h2&gt;
+
+&lt;p&gt;Below is a collection of two CC-licensed photographs celebrating Porto's iconic bridges. Each image remains in its original form, unmodified, making this a &lt;strong&gt;collection&lt;/strong&gt; rather than a remix.&lt;/p&gt;
+
+&lt;div class="collection-grid"&gt;
+  &lt;div class="collection-item"&gt;
+    &lt;img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Ponte_de_D._Lu%C3%ADs_-.jpg" alt="Ponte D Luis in black and white"&gt;
+    &lt;h3&gt;Black &amp;amp; White&lt;/h3&gt;
+    &lt;p&gt;Ponte de D. Luís — the iconic two-level iron bridge in Porto, Portugal, captured in dramatic black and white.&lt;/p&gt;
+    &lt;div class="attribution"&gt;
+      &lt;a href="https://commons.wikimedia.org/wiki/File:Ponte_de_D._Lu%C3%ADs_-.jpg" target="_blank" rel="noopener"&gt;Ponte de D. Luís -.jpg&lt;/a&gt; by &lt;a href="https://commons.wikimedia.org/wiki/User:Afsalgado" target="_blank" rel="noopener"&gt;Afsalgado&lt;/a&gt;, &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;CC BY-SA 4.0&lt;/a&gt;, via Wikimedia Commons
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="collection-item"&gt;
+    &lt;img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Ponte_de_D._Luis_I_%C3%A0_noite_03.jpg" alt="Ponte D Luis at night"&gt;
+    &lt;h3&gt;Night View&lt;/h3&gt;
+    &lt;p&gt;Ponte de D. Luís — the same bridge illuminated at night, showcasing Porto's beautiful evening atmosphere.&lt;/p&gt;
+    &lt;div class="attribution"&gt;
+      &lt;a href="https://commons.wikimedia.org/wiki/File:Ponte_de_D._Luis_I_%C3%A0_noite_03.jpg" target="_blank" rel="noopener"&gt;Ponte de D. Luis I à noite 03&lt;/a&gt; by &lt;a href="https://commons.wikimedia.org/wiki/User:GualdimG" target="_blank" rel="noopener"&gt;GualdimG&lt;/a&gt;, &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;CC BY-SA 4.0&lt;/a&gt;, via Wikimedia Commons
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="license-info"&gt;
+  &lt;p&gt;&lt;strong&gt;Collection License:&lt;/strong&gt; The collection "Porto Bridges" © 2025 by André Barbosa is licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;CC BY-SA 4.0&lt;/a&gt;&lt;/p&gt;
+  &lt;div class="license-badge"&gt;CC BY-SA 4.0&lt;/div&gt;
+  &lt;p class="license-note"&gt;&lt;em&gt;This license applies to the collection itself (the selection and arrangement of these works), not to the individual photographs, which maintain their own original licenses as noted above.&lt;/em&gt;&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;h2 class="section-title"&gt;Proper Attribution for the Collection&lt;/h2&gt;
+
+&lt;h3 class="subsection-title"&gt;Individual Work Attributions&lt;/h3&gt;&lt;div class="content-box"&gt;
+  &lt;p&gt;&lt;strong&gt;Image 1:&lt;/strong&gt; "Ponte de D. Luís -" by Afsalgado is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/&lt;/p&gt;
+  &lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; &lt;a href="https://commons.wikimedia.org/wiki/File:Ponte_de_D._Lu%C3%ADs_-.jpg" target="_blank" rel="noopener"&gt;Wikimedia Commons&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;div class="content-box"&gt;
+  &lt;p&gt;&lt;strong&gt;Image 2:&lt;/strong&gt; "Ponte de D. Luis I à noite 03" by GualdimG is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/&lt;/p&gt;
+  &lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; &lt;a href="https://commons.wikimedia.org/wiki/File:Ponte_de_D._Luis_I_%C3%A0_noite_03.jpg" target="_blank" rel="noopener"&gt;Wikimedia Commons&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;h3 class="subsection-title"&gt;Collection License&lt;/h3&gt;&lt;div class="content-box"&gt;
+  &lt;p&gt;The collection "Porto Bridges" (the selection and arrangement of works) © 2025 by André Barbosa is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). This license applies to the collection itself, not to the individual works contained within, which maintain their own original licenses as noted above.&lt;/p&gt;
+  &lt;p&gt;To view a copy of this license, visit: &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;https://creativecommons.org/licenses/by-sa/4.0/&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;h2 class="section-title"&gt;Quick Reference: Collections vs. Remixes&lt;/h2&gt;&lt;table class="comparison-table"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Aspect&lt;/th&gt;
+      &lt;th&gt;Collection&lt;/th&gt;
+      &lt;th&gt;Remix/Adaptation&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Definition&lt;/td&gt;
+      &lt;td&gt;Gathering of separate, distinct works&lt;/td&gt;
+      &lt;td&gt;Modified or transformed work&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Original Works&lt;/td&gt;
+      &lt;td&gt;Remain unchanged and complete&lt;/td&gt;
+      &lt;td&gt;Are modified, transformed, or incorporated&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ND Restriction&lt;/td&gt;
+      &lt;td&gt;Can include ND works&lt;/td&gt;
+      &lt;td&gt;Cannot use ND works&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Your License&lt;/td&gt;
+      &lt;td&gt;The collection license applies only to your contributions (selection, arrangement, added material), and it must not grant permissions that conflict with the original licenses of the individual works.&lt;/td&gt;
+      &lt;td&gt;Must respect SA if present in original&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Attribution&lt;/td&gt;
+      &lt;td&gt;Credit each work per its license&lt;/td&gt;
+      &lt;td&gt;Credit original and indicate changes&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Separability&lt;/td&gt;
+      &lt;td&gt;Works easily separated&lt;/td&gt;
+      &lt;td&gt;Elements integrated into new work&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Example&lt;/td&gt;
+      &lt;td&gt;Photo gallery, playlist, anthology&lt;/td&gt;
+      &lt;td&gt;Translated text, edited image, mashup&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;&lt;h2 class="section-title"&gt;CC Adapter's License Chart&lt;/h2&gt;&lt;p&gt;The following chart shows which Creative Commons licenses can be combined when creating remixes and adaptations.&lt;/p&gt;&lt;div class="chart-section"&gt;
+  &lt;a href="https://commons.wikimedia.org/wiki/File:CC_Adapter%27s_License_Chart_vectorized.svg" target="_blank" rel="noopener"&gt;
+    &lt;img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/CC_Adapter%27s_License_Chart_vectorized.svg" alt="CC License Compatibility Chart"&gt;
+  &lt;/a&gt;
+  &lt;div class="attribution"&gt;
+    &lt;a href="https://commons.wikimedia.org/wiki/File:CC_Adapter%27s_License_Chart_vectorized.svg" target="_blank" rel="noopener"&gt;CC Adapter's License Chart vectorized.svg&lt;/a&gt; by &lt;a href="https://commons.wikimedia.org/wiki/User:Swarabakti" target="_blank" rel="noopener"&gt;Swarabakti&lt;/a&gt;, &lt;a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener"&gt;CC BY 4.0&lt;/a&gt;, via Wikimedia Commons
+  &lt;/div&gt;
+&lt;/div&gt;&lt;div class="content-box"&gt;
+  &lt;h4&gt;How to Read This Chart&lt;/h4&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Rows represent the original work's license&lt;/li&gt;
+    &lt;li&gt;Columns represent possible licenses for your adaptation&lt;/li&gt;
+    &lt;li&gt;Green indicates the combination is allowed&lt;/li&gt;
+    &lt;li&gt;Red indicates the combination is not permitted&lt;/li&gt;
+    &lt;li&gt;Pay special attention to ShareAlike requirements, they limit your license choices&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;div class="footer-license"&gt;
+  &lt;h3&gt;License for This Blog Post&lt;/h3&gt;
+  &lt;p&gt;&lt;strong&gt;"Understanding Creative Commons Licenses: Collections vs. Remixes"&lt;/strong&gt;, created in 2025 by André Barbosa for Wikimedia Portugal is licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)&lt;/a&gt;.&lt;/p&gt;
+  &lt;div class="license-badge"&gt;CC BY-SA 4.0&lt;/div&gt;
+  &lt;p class="footer-lead"&gt;&lt;strong&gt;You are free to:&lt;/strong&gt;&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Share — copy and redistribute the material in any medium or format&lt;/li&gt;
+    &lt;li&gt;Adapt — remix, transform, and build upon the material for any purpose, even commercially&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p class="footer-lead"&gt;&lt;strong&gt;Under the following terms:&lt;/strong&gt;&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made&lt;/li&gt;
+    &lt;li&gt;ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p class="footer-lead"&gt;To view a copy of this license, visit: &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;https://creativecommons.org/licenses/by-sa/4.0/&lt;/a&gt;&lt;/p&gt;
+  &lt;p class="footer-note"&gt;&lt;strong&gt;Sources:&lt;/strong&gt; Content adapted from &lt;a href="https://creativecommons.org/course/cc-cert-edu/" target="_blank" rel="noopener"&gt;Creative Commons Certificate for Open Culture&lt;/a&gt; by Creative Commons, licensed under CC BY 4.0. Images used in the "Porto Bridges" collection are from Wikimedia Commons and maintain their original CC BY-SA 4.0 licenses as attributed above.&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&amp;lt;/div&amp;gt;&lt;/p&gt;
+</content></entry><entry><title>Understanding CC Licenses and Public Domain Tools</title><link href="https://alchimista.pt/blog/understanding-cc-licenses-and-public-domain-tools/" rel="alternate"/><updated>2025-11-23T00:00:00Z</updated><author><name>André Barbosa</name></author><id>urn:uuid:4445a9c2-8759-36b4-8e9a-c96682e6a540</id><content type="html">&lt;div class="cc-guide"&gt;
+
+&lt;div class="intro-section"&gt;
+  &lt;p&gt;Working with open educational resources and digital collections means navigating the sometimes confusing world of Creative Commons licenses and public domain designations. After three years of working with partners on publications, I've learned that understanding how these licenses work, and whom they restrict, is fundamental to effective collaboration and resource sharing.&lt;/p&gt;
+&lt;/div&gt;&lt;h2 class="section-title"&gt;The Three Layers: How CC Licenses Actually Work&lt;/h2&gt;
+&lt;p&gt;One of Creative Commons' most elegant innovations is the three-layer design that makes licenses simultaneously legally enforceable, human-readable, and machine-discoverable.&lt;/p&gt;
+
+&lt;div class="layer-grid"&gt;
+  &lt;div class="layer-card"&gt;
+    &lt;h3&gt;1. Legal Code&lt;/h3&gt;
+    &lt;p&gt;The legally precise text written in formal legal language that holds up in court. It defines the exact terms of use with all the necessary legal terminology and provisions. While most people never read this layer, it's the foundation that makes CC licenses legally valid worldwide.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="layer-card"&gt;
+    &lt;h3&gt;2. Commons Deed&lt;/h3&gt;
+    &lt;p&gt;The human-readable summary that explains what users can and cannot do with the work in plain language. Think of it as the "user manual" for the license. When you see those familiar license badges on websites, clicking them takes you to this layer.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="layer-card"&gt;
+    &lt;h3&gt;3. Machine-Readable Code&lt;/h3&gt;
+    &lt;p&gt;Hidden metadata embedded in the work that allows search engines, repositories, and other technologies to automatically recognize and understand the license terms. This makes CC-licensed works discoverable through specialized tools.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="important-note"&gt;
+  &lt;p&gt;&lt;strong&gt;Why This Matters:&lt;/strong&gt; This three-layer approach ensures that CC licenses work for lawyers, everyday users, and technology platforms simultaneously, making open content both legally sound and practically usable.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;h2 class="section-title"&gt;The Four License Elements&lt;/h2&gt;
+&lt;p&gt;Creative Commons licenses are constructed from four basic elements that can be combined in different ways. Every CC license includes Attribution (BY), and the other three elements are optional additions.&lt;/p&gt;
+
+&lt;div class="element-grid"&gt;
+  &lt;div class="element-card"&gt;
+    &lt;h3&gt;Attribution (BY)&lt;/h3&gt;
+    &lt;p&gt;Users must give appropriate credit to the creator, provide a link to the license, and indicate if changes were made. This element appears in all six CC licenses, it's the foundation of the system.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="element-card"&gt;
+    &lt;h3&gt;NonCommercial (NC)&lt;/h3&gt;
+    &lt;p&gt;This restricts use to non-commercial purposes. Users can freely use the work for education, research, and personal projects, but cannot use it for commercial gain. Important: the original creator can still sell their own work.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="element-card"&gt;
+    &lt;h3&gt;ShareAlike (SA)&lt;/h3&gt;
+    &lt;p&gt;If users create derivative works, they must distribute them under the same license as the original. This creates a "copyleft" effect, ensuring that adaptations remain open. Wikipedia uses this approach.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="element-card"&gt;
+    &lt;h3&gt;NoDerivatives (ND)&lt;/h3&gt;
+    &lt;p&gt;Users can copy and redistribute the work but cannot create adaptations or modifications. The work must be shared in its original form. Note: ND and SA are mutually exclusive.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h2 class="section-title"&gt;The Six Creative Commons Licenses&lt;/h2&gt;
+&lt;p&gt;Combining these elements creates six standard licenses, arranged here from most to least permissive.&lt;/p&gt;
+
+&lt;div class="license-grid"&gt;
+  &lt;div class="license-card"&gt;
+    &lt;div class="license-title"&gt;
+      &lt;span&gt;CC BY&lt;/span&gt;
+      &lt;img src="https://licensebuttons.net/l/by/3.0/88x31.png" alt="CC BY" class="license-badge-img"&gt;
+    &lt;/div&gt;
+    &lt;div class="license-subtitle"&gt;Attribution&lt;/div&gt;
+    &lt;p&gt;&lt;strong&gt;Most permissive.&lt;/strong&gt; Others can distribute, remix, adapt, and build upon your work, even commercially, as long as they credit you. This is the recommended license for maximum dissemination and the standard for open access scholarly articles.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="license-card"&gt;
+    &lt;div class="license-title"&gt;
+      &lt;span&gt;CC BY-SA&lt;/span&gt;
+      &lt;img src="https://licensebuttons.net/l/by-sa/3.0/88x31.png" alt="CC BY-SA" class="license-badge-img"&gt;
+    &lt;/div&gt;
+    &lt;div class="license-subtitle"&gt;Attribution-ShareAlike&lt;/div&gt;
+    &lt;p&gt;Others can remix and build upon your work even commercially, but must credit you and license new creations under identical terms. Wikipedia uses this license.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="license-card"&gt;
+    &lt;div class="license-title"&gt;
+      &lt;span&gt;CC BY-NC&lt;/span&gt;
+      &lt;img src="https://licensebuttons.net/l/by-nc/3.0/88x31.png" alt="CC BY-NC" class="license-badge-img"&gt;
+    &lt;/div&gt;
+    &lt;div class="license-subtitle"&gt;Attribution-NonCommercial&lt;/div&gt;
+    &lt;p&gt;Others can remix and adapt your work non-commercially. Derivative works don't need to be licensed on the same terms, but all uses must be non-commercial and give credit.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="license-card"&gt;
+    &lt;div class="license-title"&gt;
+      &lt;span&gt;CC BY-NC-SA&lt;/span&gt;
+      &lt;img src="https://licensebuttons.net/l/by-nc-sa/3.0/88x31.png" alt="CC BY-NC-SA" class="license-badge-img"&gt;
+    &lt;/div&gt;
+    &lt;div class="license-subtitle"&gt;Attribution-NonCommercial-ShareAlike&lt;/div&gt;
+    &lt;p&gt;Combines non-commercial restrictions with the ShareAlike requirement. Others can build upon your work non-commercially, but must credit you and license new creations identically.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="license-card"&gt;
+    &lt;div class="license-title"&gt;
+      &lt;span&gt;CC BY-ND&lt;/span&gt;
+      &lt;img src="https://licensebuttons.net/l/by-nd/3.0/88x31.png" alt="CC BY-ND" class="license-badge-img"&gt;
+    &lt;/div&gt;
+    &lt;div class="license-subtitle"&gt;Attribution-NoDerivatives&lt;/div&gt;
+    &lt;p&gt;Others can redistribute your work commercially or non-commercially with credit, but cannot modify it. Useful when you want wide distribution but want to maintain the work's integrity.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="license-card"&gt;
+    &lt;div class="license-title"&gt;
+      &lt;span&gt;CC BY-NC-ND&lt;/span&gt;
+      &lt;img src="https://licensebuttons.net/l/by-nc-nd/3.0/88x31.png" alt="CC BY-NC-ND" class="license-badge-img"&gt;
+    &lt;/div&gt;
+    &lt;div class="license-subtitle"&gt;Attribution-NonCommercial-NoDerivatives&lt;/div&gt;
+    &lt;p&gt;&lt;strong&gt;Most restrictive.&lt;/strong&gt; Others can download and share your work with credit, but cannot change it or use it commercially. This significantly limits educational reuse.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h2 class="section-title"&gt;The Two Public Domain Tools&lt;/h2&gt;
+&lt;p&gt;These are NOT licenses: they are tools for dedicating works to or marking works already in the public domain.&lt;/p&gt;
+
+&lt;div class="pd-grid"&gt;
+  &lt;div class="pd-card"&gt;
+    &lt;h3&gt;
+      &lt;span&gt;CC0 (CC Zero)&lt;/span&gt;
+      &lt;img src="https://licensebuttons.net/p/zero/1.0/88x31.png" alt="CC0" class="pd-badge-img"&gt;
+    &lt;/h3&gt;
+    &lt;div class="pd-badge"&gt;Public Domain Dedication&lt;/div&gt;
+    &lt;p&gt;A tool for creators to waive all their copyright and related rights in their work, dedicating it to the public domain. To the extent legally possible, the creator surrenders all copyright worldwide.&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;When to use:&lt;/strong&gt; When you want to place your own work into the public domain with no conditions whatsoever, not even attribution is required, though it's always appreciated.&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;Perfect for:&lt;/strong&gt; Research data, government documents, factual databases&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="pd-card"&gt;
+    &lt;h3&gt;
+      &lt;span&gt;PDM (Public Domain Mark)&lt;/span&gt;
+      &lt;img src="https://licensebuttons.net/p/mark/1.0/88x31.png" alt="Public Domain Mark" class="pd-badge-img"&gt;
+    &lt;/h3&gt;
+    &lt;div class="pd-badge"&gt;Public Domain Marker&lt;/div&gt;
+    &lt;p&gt;A tool for marking works that are already in the public domain because copyright has expired, been forfeited, or is inapplicable. This is a label, not a legal instrument.&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;When to use:&lt;/strong&gt; When you want to identify and label a work that is already in the public domain, making it easier for others to find and use.&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;Perfect for:&lt;/strong&gt; Digitized historical materials, expired copyrights&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="content-box"&gt;
+  &lt;h4&gt;How PD Tools Differ from CC Licenses&lt;/h4&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Not licenses:&lt;/strong&gt; They don't grant permissions. They indicate no permission is needed&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;No restrictions:&lt;/strong&gt; Public domain works can be used for any purpose without attribution or other requirements&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Cannot be revoked:&lt;/strong&gt; Once in the public domain, always in the public domain&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Different purposes:&lt;/strong&gt; CC0 is for dedication; PDM is for identification&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;No license elements:&lt;/strong&gt; BY, NC, SA, and ND don't apply to public domain&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;h2 class="section-title"&gt;How Exceptions and Limitations to Copyright Affect CC Licensed Works&lt;/h2&gt;&lt;div class="definition"&gt;
+  &lt;p&gt;&lt;strong&gt;What are Exceptions and Limitations?&lt;/strong&gt; These are legal provisions that allow certain uses of copyrighted works without permission. In the US, this includes "fair use" for purposes like criticism, commentary, news reporting, teaching, scholarship, and research. Other countries have similar provisions called "fair dealing" or specific educational exceptions.&lt;/p&gt;
+&lt;/div&gt;&lt;div class="important-note"&gt;
+  &lt;p&gt;&lt;strong&gt;Key Principle: Exceptions ALWAYS Apply&lt;/strong&gt;&lt;/p&gt;
+  &lt;p&gt;Creative Commons licenses do not reduce, limit, or restrict any rights under exceptions and limitations to copyright. These rights exist independently and are preserved regardless of the license applied.&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;h3 class="subsection-title"&gt;What This Means in Practice&lt;/h3&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Users retain all exception rights:&lt;/strong&gt; Even if a work is licensed CC BY-NC-ND (most restrictive), users can still make fair use of it under applicable copyright law.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Educational use:&lt;/strong&gt; Teachers can use CC-licensed works under educational exceptions, and the CC license often makes it even easier by granting explicit permission.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Criticism and commentary:&lt;/strong&gt; You can quote from and comment on CC-licensed works under fair use/fair dealing, even if the license is NC or ND.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;CC licenses are "baseline" permissions:&lt;/strong&gt; They provide a minimum set of permissions that work alongside (not instead of) existing copyright exceptions.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;International variations:&lt;/strong&gt; Different countries have different exceptions and limitations, and CC licenses respect all of them.&lt;/li&gt;
+&lt;/ul&gt;&lt;div class="important-note"&gt;
+  &lt;p&gt;&lt;strong&gt;Practical Implication:&lt;/strong&gt; If a use would be permitted under fair use or another copyright exception, a CC license cannot prohibit it. The license provides additional permissions beyond what copyright law already allows, it's always additive, never restrictive of existing rights.&lt;/p&gt;
+&lt;/div&gt;&lt;h2 class="section-title"&gt;Application to Institutional Work&lt;/h2&gt;&lt;div class="institutional-grid"&gt;
+  &lt;div class="institutional-card"&gt;
+    &lt;h3&gt;For Educational Institutions&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;strong&gt;OER Development:&lt;/strong&gt; Use CC BY or CC BY-SA for maximum reusability and adaptation&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Research Publications:&lt;/strong&gt; CC BY is standard for open access scholarly articles&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Student Work:&lt;/strong&gt; Help students understand licensing options&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Institutional Repositories:&lt;/strong&gt; Mark public domain materials with PDM; encourage CC0 for data&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+  &lt;div class="institutional-card"&gt;
+    &lt;h3&gt;For Libraries and Archives&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;strong&gt;Digitized Collections:&lt;/strong&gt; Use PDM for public domain materials. Don't add unnecessary restrictions&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Composite Works:&lt;/strong&gt; Provide element-by-element rights information (novel vs. introduction)&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Finding Aids:&lt;/strong&gt; Consider CC BY for metadata to enable reuse&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Rights Statements:&lt;/strong&gt; Maintain accurate, granular copyright information&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/div&gt;&lt;div class="content-box"&gt;
+  &lt;h4&gt;Common Institutional Scenarios&lt;/h4&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Adapting OER:&lt;/strong&gt; Check if ShareAlike requires you to use the same license&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Commercial Partnerships:&lt;/strong&gt; Ensure NC-licensed works aren't used commercially by partners&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Creating Databases:&lt;/strong&gt; Consider CC0 for factual data&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Historical Materials:&lt;/strong&gt; Research copyright status before applying licenses. Don't restrict public domain works&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;&lt;h2 class="section-title"&gt;What I Wish I'd Known Three Years Ago&lt;/h2&gt;&lt;div class="content-box"&gt;
+  &lt;p&gt;The distinction between what licensors can do versus what licensees can do has been my biggest learning curve. The licensor (original copyright holder) always retains all rights and can separately license or sell their work however they choose. The restrictions in a CC license only apply to licensees: the people using the work.&lt;/p&gt;
+  &lt;p&gt;This means when you license your work CC BY-NC, you're not preventing yourself from commercial use, you're only restricting others. And once you've applied a CC license, while you can stop distributing under that license, anyone who already obtained the work under those terms can continue using it forever. CC licenses are irrevocable.&lt;/p&gt;
+&lt;/div&gt;&lt;h2 class="section-title"&gt;Moving Forward with Confidence&lt;/h2&gt;&lt;p&gt;Creative Commons licenses and public domain tools provide a flexible, legally sound framework for sharing and reusing creative and educational works. By understanding the three layers, four elements, six licenses, and two public domain tools, along with how they interact with existing copyright exceptions, institutions can make informed decisions that balance openness with appropriate protection.&lt;/p&gt;&lt;p&gt;The goal isn't always maximum openness; it's choosing the right tool for your specific situation and clearly communicating rights information to users. Whether you're creating OER, digitizing collections, or helping students license their work, understanding these fundamentals empowers better decision-making in service of the open culture mission.&lt;/p&gt;&lt;div class="footer-license"&gt;
+  &lt;h3&gt;License for This Blog Post&lt;/h3&gt;
+  &lt;p&gt;&lt;strong&gt;"Understanding CC Licenses and Public Domain Tools"&lt;/strong&gt;, created in 2025 by André Barbosa for Wikimedia Portugal is licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)&lt;/a&gt;.&lt;/p&gt;
+  &lt;div class="license-badge"&gt;CC BY-SA 4.0&lt;/div&gt;
+  &lt;p class="footer-lead"&gt;&lt;strong&gt;You are free to:&lt;/strong&gt;&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Share — copy and redistribute the material in any medium or format&lt;/li&gt;
+    &lt;li&gt;Adapt — remix, transform, and build upon the material for any purpose, even commercially&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p class="footer-lead"&gt;&lt;strong&gt;Under the following terms:&lt;/strong&gt;&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made&lt;/li&gt;
+    &lt;li&gt;ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt; Content adapted from &lt;a href="https://creativecommons.org/course/cc-cert-edu/" target="_blank" rel="noopener"&gt;Creative Commons Certificate for Open Culture&lt;/a&gt; by Creative Commons, licensed under CC BY 4.0.&lt;/p&gt;
+  &lt;p class="footer-lead"&gt;To view a copy of this license, visit: &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;https://creativecommons.org/licenses/by-sa/4.0/&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&amp;lt;/div&amp;gt;&lt;/p&gt;
+</content></entry><entry><title>Copyright Law</title><link href="https://alchimista.pt/blog/copyright-law/" rel="alternate"/><updated>2025-10-16T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:e68127d3-0d7c-374a-844b-e5a1b8380403</id><content type="html">&lt;p&gt;In today’s digital age, where creative content and information are shared globally at the click of a button, understanding copyright law has become more essential than ever for creators, consumers, cultural institutions and businesses alike. As a cornerstone of intellectual property rights, copyright protects original works, ranging from music and film to images, educational materials, and even memes, ensuring that creators are recognized and rewarded for their efforts.&lt;/p&gt;
+&lt;p&gt;At the same time, understanding copyright also opens up opportunities for responsible content sharing and reuse through mechanisms such as fair use, the public domain, and open licensing. By learning how copyright operates, individuals and institutions can both safeguard creative works and promote wider public access to culture, knowledge, and innovation in an increasingly connected world.&lt;/p&gt;
+&lt;h3&gt;What is copyright?&lt;/h3&gt;
+&lt;p&gt;Copyright is a type of legal protection for original creative work. It automatically applies as soon as someone creates something and records it in a physical or digital form, without the need for a formal recognition process. This includes many kinds of work like paintings, photos, drawings, songs, recordings, computer programs, books, poems, blog posts, movies, buildings, plays, and much more.&lt;/p&gt;
+&lt;p&gt;Copyright law defines the basic rules for how original works can be used. It grants creators exclusive rights over their creations, meaning that others cannot copy, share, perform, or adapt them without permission from the copyright holder. At the same time, it provides clear guidelines for how creative works can be shared and monetized, offering a structured system for licensing.&lt;/p&gt;
+&lt;p&gt;Most countries separate copyright into two main types of rights:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Economic rights:&lt;/strong&gt; These give creators the ability to earn money when others use their work. For example, they can sell, license, or charge fees for reproduction, performance, or distribution.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Moral rights:&lt;/strong&gt; These protect the personal connection between the creator and their work. They include the right to be recognized as the author and the right to protect the integrity of their work.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Through licensing, creators can allow others to use their work legally under specific conditions while still maintaining ownership and control.&lt;/p&gt;
+&lt;p&gt;Importantly, copyright protection applies not to the underlying facts or ideas, but to the unique expression and form through which they are communicated. It might not apply to things like titles, slogans, or logos unless they show enough creative originality.&lt;/p&gt;
+&lt;p&gt;Copyright law aims to balance the rights of creators with the public’s interest. After a set period, protected works eventually enter the public domain, where they can be freely used by anyone. This shift is important because it allows people to access, reuse, and build upon older works, encouraging new ideas and creative projects. Classic books, historical records, and famous artworks in the public domain often inspire fresh interpretations, adaptations, and educational uses. In this way, copyright not only supports individual creators but also helps share knowledge and preserve cultural heritage for future generations.&lt;/p&gt;
+&lt;h3&gt;Purpose of Copyright&lt;/h3&gt;
+&lt;p&gt;The purpose of copyright is to protect original creative works and encourage innovation by giving creators exclusive rights to control how their work is used. It also ensures that the public eventually gains free access to these works through the public domain.&lt;/p&gt;
+&lt;p&gt;Copyright law is based on two main ideas, though these can differ across legal systems:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Utilitarian approach:&lt;/strong&gt; This view sees copyright as a way to encourage people to create by offering rewards, such as money or recognition. The goal is to benefit society through the creative works that result. This approach is mainly used in the common law tradition (e.g., the U.S. and U.K.).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Author’s rights approach:&lt;/strong&gt; This view focuses on the personal bond between creators and their work. It emphasizes moral rights, like the right to be credited and the right to protect the work’s integrity. This approach is more common in civil law.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Copyright vs. Other Intellectual Property Rights&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://commons.wikimedia.org/wiki/File:Mickey_Mouse_Trademark_and_Copyright_Do_and_Don%E2%80%99t.png"&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Mickey_Mouse_Trademark_and_Copyright_Do_and_Don%E2%80%99t.png/500px-Mickey_Mouse_Trademark_and_Copyright_Do_and_Don%E2%80%99t.png" alt="Mickey Mouse Trademark and Copyright Do and Don’t"&gt;&lt;/a&gt;
+&lt;em&gt;Public domain, by &lt;a href="https://commons.wikimedia.org/wiki/File:Mickey_Mouse_Trademark_and_Copyright_Do_and_Don%E2%80%99t.png"&gt;Jennifer Jenkins and S. Dudley&lt;/a&gt;, via Wikimedia Commons.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Copyright is one of several legal tools used to protect intellectual property (IP), which refers to creations of the mind—such as inventions, artistic works, designs, symbols, and names. While copyright specifically safeguards original expressions of ideas, other forms of IP law serve different purposes and apply to different types of creations. Understanding how copyright compares to other IP rights helps clarify what kind of protection is appropriate for a given work or innovation.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Copyright&lt;/strong&gt; protects the specific expression of ideas—like a book, song, or painting—and arises automatically when the work is fixed in a tangible form; registration is optional but can strengthen enforcement options.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Trademarks&lt;/strong&gt; protect identifiers that signal the origin of goods or services and are intended to prevent consumer confusion; trademark rights are maintained through use and formal registration provides stronger nationwide or regional protection and enforcement.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Patents&lt;/strong&gt; protect inventions that are novel, useful, and non-obvious by granting the inventor exclusive rights for a limited time after a formal examination and grant process; patents require filing, statutory requirements, and typically expire after a fixed term.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;These forms of intellectual property can overlap for a single product: for example, software may be covered by copyright (code, interface), trademarks (brand name), and patents (novel algorithms or technical features).&lt;/p&gt;
+&lt;h3&gt;Exceptions and limitations to copyright&lt;/h3&gt;
+&lt;p&gt;Exceptions and limitations are legal provisions that allow the use of copyrighted works without the creator’s permission in certain circumstances, aiming to balance the rights of creators with the public interest.&lt;/p&gt;
+&lt;p&gt;Typical situations include education, quoting, news reporting, research, parody, and accessibility for people with disabilities. Some legal systems apply flexible rules, such as fair use, which considers purpose, amount, and market impact, while others follow fixed lists, like fair dealing, specifying only certain allowed uses. International law requires that exceptions be narrowly defined and not adversely affect the work’s normal market.&lt;/p&gt;
+&lt;p&gt;Certain schemes, like compulsory licensing, permit the reuse of works—commonly music—without the rightsholder’s direct permission in exchange for predetermined fees. Additionally, international agreements, such as the Marrakesh Treaty, allow the creation and distribution of accessible-format copies of published works for people who are blind, visually impaired, or otherwise print-disabled, improving access to knowledge and culture.&lt;/p&gt;
+&lt;h3&gt;Public domain&lt;/h3&gt;
+&lt;p&gt;The public domain comprises creative works no longer protected by copyright, allowing anyone to use them freely without permission or payment. Works usually enter the public domain when copyright expires (typically the author’s life plus a set number of years),&lt;/p&gt;
+&lt;div class="footer-license"&gt;
+  &lt;h3&gt;License for This Blog Post&lt;/h3&gt;
+  &lt;p&gt;&lt;strong&gt;"Copyright Law"&lt;/strong&gt;, created in 2025 by André Barbosa is licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)&lt;/a&gt;.&lt;/p&gt;
+  &lt;div class="license-badge"&gt;CC BY-SA 4.0&lt;/div&gt;
+  &lt;p class="footer-lead"&gt;&lt;strong&gt;You are free to:&lt;/strong&gt;&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Share — copy and redistribute the material in any medium or format&lt;/li&gt;
+    &lt;li&gt;Adapt — remix, transform, and build upon the material for any purpose, even commercially&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p class="footer-lead"&gt;&lt;strong&gt;Under the following terms:&lt;/strong&gt;&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made&lt;/li&gt;
+    &lt;li&gt;ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt; Content adapted from &lt;a href="https://creativecommons.org/course/cc-cert-edu/" target="_blank" rel="noopener"&gt;Creative Commons Certificate for Open Culture&lt;/a&gt; by Creative Commons, licensed under CC BY 4.0.&lt;/p&gt;
+  &lt;p class="footer-lead"&gt;To view a copy of this license, visit: &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;https://creativecommons.org/licenses/by-sa/4.0/&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</content></entry><entry><title>What is Creative Commons</title><link href="https://alchimista.pt/blog/what-is-creative-commons/" rel="alternate"/><updated>2025-10-04T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:a657f889-8411-3d8c-b08c-1c9b04b41e6c</id><content type="html">&lt;h3&gt;What is Creative Commons&lt;/h3&gt;
+&lt;p&gt;The modern concept of copyright emerged in the 15th century, following the invention of the movable-type printing press, which revolutionized the production of written works by making them faster and more widely accessible. In the early years, there was no specific legislation regulating the reproduction of texts, and popular works were often reprinted by printers unconnected to the original authors or publishers. This practice led to conflicts and economic harm, prompting the gradual creation of a legal framework to protect creators and other participants in the publishing process.&lt;/p&gt;
+&lt;p&gt;From this context arose the system of copyright and related rights, but it was only in 1886, with the adoption of the Berne Convention for the Protection of Literary and Artistic Works, that nations formally agreed to recognize each other’s copyrights. The Convention also introduced a fundamental principle that endures to this day, assuring that creative works are protected automatically, without the need for formal registration.&lt;/p&gt;
+&lt;p&gt;In 1989, the WWW was invented at CERN by the team of &lt;a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee"&gt;Tim Berners-Lee&lt;/a&gt;, in a paradigm of free information, with programs and documents being shared openly. But a few years later, tension grew between companies seeking to obtain proprietary rights to software and hardware and those defending the freedom to access, share, and reuse those products. Following that tension, with the widespread adoption of the internet and personal computers, there was a huge increase in information flows, and once more, companies tried to obtain proprietary rights and gains with that new flow of information.&lt;/p&gt;
+&lt;p&gt;In 1998, the &lt;a href="https://en.wikipedia.org/wiki/Copyright_Term_Extension_Act"&gt;Sonny Bono Copyright Term Extension Act&lt;/a&gt; (CTEA) was approved in the US Congress, extending the copyright term for works in the United States by 20 years. According to the new regulations, an individual author’s work would become protected until 70 years after the creator’s death, and if the author is a company, it would be protected for 120 years after creation or 95 years after publication, whichever comes first.&lt;/p&gt;
+&lt;p&gt;This increase of the protection timeline was not peaceful. On January 11 of the next year, Stanford law professor &lt;a href="https://en.wikipedia.org/wiki/Lawrence_Lessig"&gt;Lawrence Lessig&lt;/a&gt; represented &lt;a href="https://en.wikipedia.org/wiki/Eric_Eldred"&gt;Eric Eldred&lt;/a&gt;, an Internet publisher known for sharing public domain works, and filed a complaint in the United States District Court for the District of Columbia. This was the origin of the &lt;a href="https://en.wikipedia.org/wiki/Eldred_v._Ashcroft"&gt;Eldred v. Ashcroft&lt;/a&gt; case, which sought to prove that the CTEA violated several Constitutional principles. This case reached the Supreme Court in 2003, and the CTEA was considered in compliance with US Constitution and regulations.&lt;/p&gt;
+&lt;p&gt;But the defeat didn't stop Lessig, nor the movement of supporters, and in 2001 Lawrence Lessig, Hal Abelson, and Eric Eldred created &lt;a href="https://creativecommons.org/"&gt;Creative Commons&lt;/a&gt;, a non-profit organization dedicated to countering the dominant and increasingly restrictive permission culture of copyright. In December 2002, the first &lt;a href="https://creativecommons.org/share-your-work/"&gt;CC licenses&lt;/a&gt; were published, opening a new era in content licensing.&lt;/p&gt;
+&lt;p&gt;Currently, Creative Commons provides free, easy-to-use copyright licenses allowing creators to decide how others can use their work. These licenses let creators legally share their work and allow others to reuse it. They keep their copyright but grant permission for sharing and reuse under specific conditions, giving them greater control over how their creations are distributed and reproduced. As of now, there are &lt;a href="https://creativecommons.org/share-your-work/"&gt;7 Creative Commons licenses&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://commons.wikimedia.org/wiki/File:CC_License_Requirements.png"&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/CC_License_Requirements.png/500px-CC_License_Requirements.png" alt="CC License Requirements"&gt;&lt;/a&gt;
+&lt;em&gt;By Foter, &lt;a href="https://creativecommons.org/licenses/by-sa/3.0/"&gt;CC BY-SA 3.0&lt;/a&gt;, via Wikimedia Commons.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;CC is also a worldwide network of individuals and communities around the world, supported through technical, legal, and policy solutions that enable the sharing of education, culture, and science, according to CC's vision.&lt;/p&gt;
+&lt;p&gt;Among this network, GLAM and cultural heritage organizations can use CC licenses and resources in open GLAM projects to make cultural heritage accessible, reusable, and free to the public. Together, CC and &lt;a href="https://openglam.org/"&gt;Open GLAM&lt;/a&gt; communities support the mission of cultural organizations to preserve, educate, and make culture available to everyone.&lt;/p&gt;
+&lt;h3&gt;Be Part of the Community&lt;/h3&gt;
+&lt;p&gt;There are several ways to engage with the Creative Commons community:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://network.creativecommons.org/?ref=global-affiliate-network"&gt;Participate in the Global Network&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://creativecommons.org/blog/"&gt;Read the Blog&lt;/a&gt; for CC tips and news about the ongoing work at CC&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://summit.creativecommons.org/"&gt;Attend a CC Summit&lt;/a&gt; to meet other CC advocates&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.classy.org/give/313412/#!/donation/checkout"&gt;Donate&lt;/a&gt; to help support the CC cause&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Use the License&lt;/h3&gt;
+&lt;p&gt;Creative Commons offers a simple &lt;a href="https://creativecommons.org/share-your-work/"&gt;guide&lt;/a&gt; to help creators choose and apply the right license for their work. It also provides tools like &lt;a href="https://search.creativecommons.org/"&gt;CC Search&lt;/a&gt;, which make it easy to find and use openly licensed content from across the web.&lt;/p&gt;
+&lt;h3&gt;Learn More About Creative Commons&lt;/h3&gt;
+&lt;p&gt;Follow a &lt;a href="https://certificates.creativecommons.org"&gt;certification&lt;/a&gt; course.&lt;/p&gt;
+&lt;div class="footer-license"&gt;
+  &lt;h3&gt;License for This Blog Post&lt;/h3&gt;
+  &lt;p&gt;&lt;strong&gt;"What is Creative Commons"&lt;/strong&gt;, created in 2025 by André Barbosa is licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)&lt;/a&gt;.&lt;/p&gt;
+  &lt;div class="license-badge"&gt;CC BY-SA 4.0&lt;/div&gt;
+  &lt;p class="footer-lead"&gt;&lt;strong&gt;You are free to:&lt;/strong&gt;&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Share — copy and redistribute the material in any medium or format&lt;/li&gt;
+    &lt;li&gt;Adapt — remix, transform, and build upon the material for any purpose, even commercially&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p class="footer-lead"&gt;&lt;strong&gt;Under the following terms:&lt;/strong&gt;&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made&lt;/li&gt;
+    &lt;li&gt;ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt; Content adapted from &lt;a href="https://creativecommons.org/course/cc-cert-edu/" target="_blank" rel="noopener"&gt;Creative Commons Certificate for Open Culture&lt;/a&gt; by Creative Commons, licensed under CC BY 4.0.&lt;/p&gt;
+  &lt;p class="footer-lead"&gt;To view a copy of this license, visit: &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"&gt;https://creativecommons.org/licenses/by-sa/4.0/&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</content></entry><entry><title>Configuração de uma VPN FLUP no Ubuntu</title><link href="https://alchimista.pt/blog/configurar-uma-vpn-flup-no-ubuntu/" rel="alternate"/><updated>2024-12-28T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:c4bcf117-f343-3c4d-8488-242704cd8424</id><content type="html">&lt;p&gt;&lt;a title="Dylan Araps (GPLv3 &lt;http://www.gnu.org/licenses/gpl-3.0.html&gt; ou MIT &lt;http://opensource.org/licenses/mit-license.php&gt;), através da wiki Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/5/5b/VirtualBox_Ubuntu_23.10_10_12_2023_13_46_55.png"&gt;&lt;img width="325" alt="André Barbosa e Waldir Pimenta, a caminho da Wikimania 2024" src="https://upload.wikimedia.org/wikipedia/commons/5/5b/VirtualBox_Ubuntu_23.10_10_12_2023_13_46_55.png"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;br/&gt;
+Recentemente precisei de consultar uns artigos científicos, e para tal necessitei de aceder através da VPN da FLUP em linux, algo que não se encontra documentado. Após várias tentativas frustradas de configuração, e até porque tinha já configurado o meu acesso à VPN da FEUP de forma simples, bastando seguir as &lt;a href="https://www.up.pt/portal/pt/updigital/servicos/redes-conetividade/configuracao-manual-feup-ubuntu-pptp/"&gt;instruções fornecidas&lt;/a&gt;, reparo que na documentação de configuração em windows, o nome usado para a ligação de exemplo é "&lt;em&gt;VPN FLUP SSTP&lt;/em&gt;". Volto a abrir as instruções para a FEUP, e reparo que aí é usado o PPTP em vez do SSTP.
+&lt;br/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;br/&gt;&lt;/p&gt;
+&lt;p&gt;Não vou entrar em grandes discussões sobre o porquê de num dos casos ter de me ligar por um método obsoleto e com problemas de segurança, e noutro através de um protocolo proprietário, deixo para alguém mais entendido. Talvez nunca tenham ouvido falar de &lt;a href="https://en.wikipedia.org/wiki/OpenVPN"&gt;OpenVPN&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Mas como configurar a VPN da FLUP no ubunto? Simples, instalando o sstp-client.
+Para tal, começamos por fazer o update do sistema com&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;$ sudo apt update &amp;gt;&lt;/p&gt;
+&lt;p&gt;$ sudo apt upgrade&lt;/p&gt;
+&lt;p&gt;e de seguida instalamos o sstp-client
+&lt;br /&gt;
+$ sudo apt install sstp-client&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Com a instalação concluída, vamos a &lt;strong&gt;Definições&lt;/strong&gt; -&amp;gt; &lt;strong&gt;rede&lt;/strong&gt; -&amp;gt; &lt;strong&gt;VPN&lt;/strong&gt; e clicamos no + para adicionar uma nova VPN,&lt;/p&gt;
+&lt;p&gt;&lt;a title="Alchimista, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, através da wiki Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/d/d4/Ubuntu_SSTP_VPN_configuration_01.png"&gt;&lt;img width="325" alt="Configuração de uma VPN SSTP em ubuntu" src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Ubuntu_SSTP_VPN_configuration_01.png"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;e selecionamos a opção Protocolo de tunelamento de socket seguro (SSTP),&lt;/p&gt;
+&lt;p&gt;&lt;a title="Alchimista, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, através da wiki Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/9/90/Ubuntu_SSTP_VPN_configuration_02.png"&gt;&lt;img width="325" alt="Configuração de uma VPN SSTP em ubuntu" src="https://upload.wikimedia.org/wikipedia/commons/9/90/Ubuntu_SSTP_VPN_configuration_02.png"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;e no menu identidade definimos o nome que pretendemos para a rede, adicionamos o gateway vpn.letras.up.pt e a credencial de acesso.&lt;/p&gt;
+&lt;p&gt;&lt;a title="Alchimista, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, através da wiki Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/9/90/Ubuntu_SSTP_VPN_configuration_02.png"&gt;&lt;img width="325" alt="Configuração de uma VPN SSTP em ubuntu" src="https://upload.wikimedia.org/wikipedia/commons/d/da/Ubuntu_SSTP_VPN_configuration_03.png"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Clicamos em aplicar, e selecionamos a VPN. Na primeira ligação irá pedir a password da conta UP, e de seguida, a correr tudo bem, estamos ligados à VPN da FLUP.&lt;/p&gt;
+</content></entry><entry><title>Wikimania 2024: Katowice, we have a problem!</title><link href="https://alchimista.pt/blog/wikimania-2024-katowice-we-have-a-problem/" rel="alternate"/><updated>2024-08-06T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:ebd9d63b-d05c-30e1-957b-9e03f0d5eb9e</id><content type="html">&lt;p&gt;&lt;br/&gt;
+&lt;img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Wikimania_2024_wiki_header.png" alt="Kasia Ostrowska (bazgra_nina), CC0, através da wiki Wikimedia Commons"&gt;
+&lt;br/&gt;&lt;/p&gt;
+&lt;p&gt;Agosto começou com a Wikimania 2024, o encontro anual de wikimedistas, onde se celebra o conhecimento livre à escala global. Este ano, o tema central foi &lt;strong&gt;Collaboration of the Open&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Este ano marca também a  participação com uma forte presença de editores de Portugal, com a presença do Waldir Pimenta, Jorge Gomes, Miguel Mimoso, Ana Bragança e Flavia Doria. 6 editores de Portugal a caminho de uma invasão em Katowice!
+&lt;br/&gt;&lt;/p&gt;
+&lt;h2&gt;Dia 1: Katowice, we have a problem!&lt;/h2&gt;
+&lt;p&gt;A tarde começou bem. Eu e o Waldir encontramo-nos no aeroporto e voamos juntos até Frankfurt. Contudo, a pontualidade alemã funcionou como um pau de dois bicos. Com o atraso do voo até Frankfurt, acabamos por perder a ligação até Katowice, e fomos forçados a pernoitar em Frankfurt.&lt;/p&gt;
+&lt;p&gt;&lt;a title="Alchimista, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, através da wiki Wikimedia Commons" href="https://upload.wikimedia.org/wikipedia/commons/2/2b/Waldir_Pimenta_and_Andr%C3%A9_Barbosa.jpg"&gt;&lt;img width="325" alt="André Barbosa e Waldir Pimenta, a caminho da Wikimania 2024" src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Waldir_Pimenta_and_Andr%C3%A9_Barbosa.jpg"&gt;&lt;/a&gt;
+Este contratempo foi aproveitado para discutir ideias de projetos, partilhar motivações e novos anseios. É um facto científico que quando dois Wikimedistas se juntam, algo de maravilhoso acontece. E cumpriu-se a tradição, novamente.&lt;/p&gt;
+&lt;p&gt;A chegada ao hotel deu-se já a noite estava bem instalada, e pouco mais deu para fazer. Um jantar rápido e uma cerveja a encerrar os trabalhos do primeiro dia, antes do recolher aos quartos para umas horas de sono. Assim foi, e às 5h20 do dia seguinte já estávamos prontos a tomar o pequeno-almoço e embarcar na nova odisseia, desta vez rumo a Varsóvia.&lt;/p&gt;
+&lt;p&gt;&lt;a title="Alchimista, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, através da wiki Wikimedia Commons" href="https://upload.wikimedia.org/wikipedia/commons/8/8d/Waldir_Pimenta_and_Andr%C3%A9_Barbosa_2.jpg"&gt;&lt;img width="325" alt="André Barbosa e Waldir Pimenta, a caminho da Wikimania 2024" src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Waldir_Pimenta_and_Andr%C3%A9_Barbosa_2.jpg"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;De Frankfurt a Varsóvia foi um abrir e fechar de olhos (literalmente, depois de uma noite mal dormida), e eis que mais umas horas de espera no aeroporto revelam-se numa excelente oportunidade de avançar com alguns dos projetos na forja. Katowice está aqui ao pé, o cansaço instala-se, mas o ânimo aumenta com a proximidade da chegada.&lt;/p&gt;
+&lt;p&gt;Até já, até Katowice!&lt;/p&gt;
+</content></entry><entry><title>Wikimedia Summit 2024</title><link href="https://alchimista.pt/blog/wikimedia-summit-2024/" rel="alternate"/><updated>2024-05-25T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:259ac7ee-9f26-349f-a3f3-da81fefeb40f</id><content type="html">&lt;p&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wikimedia-Summit-2024-group-photo-1.jpg/1280px-Wikimedia-Summit-2024-group-photo-1.jpg" alt="Wikimedia Summit 2024 group photo"&gt;
+Em abril de 2024 teve lugar em Berlim o Wikimedia Summit, uma reunião anual de representantes dos Afiliados da Wikimedia, da Wikimedia Foundation e de outros grupos do movimento, como o Comité de Afiliações. A edição de 2024 teve a particularidade de ser a última edição nos moldes atuais, com a Wikimedia Alemanha, a abrir mão da organização do evento e a deixar na comunidade a definição e organização das seguintes edições.&lt;/p&gt;
+&lt;p&gt;Além da definição relativamente ao rumo que o Summit teria, a grande discussão prendeu-se com questões de governança, em especial na carta do movimento, que se encontra no seu processo final de elaboração. Para tal, ao longo de dois dias fomos discutindo ora em plenário, ora em grupos focalizados, os vários tópicos da carta do movimento.&lt;/p&gt;
+&lt;p&gt;No final, entre pontos decisivos, recomendações e recomendações extra carta do movimento, cerca de 50 pontos foram aprovados em plenário.&lt;/p&gt;
+&lt;p&gt;Paralelamente ao grande evento, desenrolava-se todo um conjunto de micro-eventos. Conheci finalmente o João Peschanski do Brasil, uma amizade construida ao longo de uma década, um respeito assente nas dificuldades que fomos atravessando, e no que fomos construindo ao longo desse tempo. Aproveitamos para por a conversa em dia, e lançar algumas sementes de projetos futuros para a lusofonia. Estar junto têm destas coisas, começamos logo a planear a próxima vez em que possamos conviver novamente.&lt;/p&gt;
+&lt;p&gt;Conheci pessoalmente também o Valério, outro veterano destas guerras com uma visão impar, assim como a Andi, uma agradável surpresa.&lt;/p&gt;
+&lt;p&gt;Ao longo das várias pausas houve oportunidade para trocar experiências com inúmeras pessoas de variados temas. O Porto Meeting e as línguas minorizadas foi um dos tópicos mais abordados. 
+Conheci a Mali Brødreskift e o Sadik Shahadu do Hub de Diversidade Linguística, e trocamos imensas experiências. O Sadik era um dos oradores convidados da edição 2023 do Porto Meeting e acabou por participar apenas virtualmente, então fomos alinhando os astros para que possa comparecer na futura edição. A Mali é extremamente conhecedora sobre projectos de línguas minoritárias, então forma longas as conversas em torno do tema, especialmente em tentar integrar o grupo do Porto Meeting no Hub, sem haver duplicação de esforços. Mais conversas ficaram alinhavadas para o futuro, há muito a discutir nesse campo.&lt;/p&gt;
+&lt;p&gt;Mais histórias aconteceram, mas ficam para os próximos posts.&lt;/p&gt;
+</content></entry><entry><title>Os artigos mais editados em 2017: artigos relacionados com Portugal e Brasil</title><link href="https://alchimista.pt/blog/os-artigos-mais-editados-em-2017-artigos-relacionados-com-portugal-e-brasil/" rel="alternate"/><updated>2017-12-28T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:1ac82512-2594-3470-9f49-109f5f4a7e49</id><content type="html">&lt;p&gt;Na elaboração da listagem dos &lt;a href="http://bitsebots.blogs.sapo.pt/os-artigos-mais-editados-em-2017-5164"&gt;artigos mais editados em 2016&lt;/a&gt; surgiu a curiosidade de saber até que ponto haveriam artigos relacionados a Portugal na lista dos mais editados, então fui desenvolvendo um sistema que permitisse de forma simples uma filtragem dos artigos mais editados por país. A solução adoptada foi criar uma listagem de todas as subcategorias de &lt;a href="https://pt.wikipedia.org/wiki/Categoria:Portugal"&gt;Categoria:Portugal&lt;/a&gt;, até um nível de profundidade 6, e comparar com as presentes nos artigos. Existem ainda pormenores a aprimorar, contudo os resultados são já convincentes.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;E se já é sabido que &lt;a href="https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%B5es_aut%C3%A1rquicas_portuguesas_de_2017"&gt;Eleições autárquicas portuguesas de 2017&lt;/a&gt; foi, de acordo com a lista de &lt;a href="http://bitsebots.blogs.sapo.pt/os-artigos-mais-editados-em-2017-5164"&gt;artigos mais editados em 2017&lt;/a&gt;, o artigo mais editado de 2017, a lista dos 25 artigos mais editados relacionados com Portugal é a seguinte:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Eleições_autárquicas_portuguesas_de_2017"&gt;Eleições autárquicas portuguesas de 2017&lt;/a&gt; (2063 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Festival_Eurovisão_da_Canção_2018"&gt;Festival Eurovisão da Canção 2018&lt;/a&gt; (847 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Santuário_de_Fátima"&gt;Santuário de Fátima&lt;/a&gt; (676 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Soy_Luna"&gt;Soy Luna&lt;/a&gt; (675 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Ouro_Verde_(telenovela"&gt;Ouro Verde (telenovela)&lt;/a&gt;) (507 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Jogo_Duplo_(telenovela"&gt;Jogo Duplo (telenovela)&lt;/a&gt;) (500 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/A_Herdeira_(telenovela"&gt;A Herdeira (telenovela)&lt;/a&gt;) (456 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/XXI_Governo_Constitucional_de_Portugal"&gt;XXI Governo Constitucional de Portugal&lt;/a&gt; (450 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Raven&amp;#39;s_Home"&gt;Raven's Home&lt;/a&gt; (401 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Pabllo_Vittar"&gt;Pabllo Vittar&lt;/a&gt; (390 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Seleção_Portuguesa_de_Futebol"&gt;Seleção Portuguesa de Futebol&lt;/a&gt; (357 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Amor_Maior"&gt;Amor Maior&lt;/a&gt; (352 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Primeira_Liga_de_2017–18"&gt;Primeira Liga de 2017–18&lt;/a&gt; (338 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Discografia_de_Anitta"&gt;Discografia de Anitta&lt;/a&gt; (338 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Cristiano_Ronaldo"&gt;Cristiano Ronaldo&lt;/a&gt; (331 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Primeira_Liga_de_2016–17"&gt;Primeira Liga de 2016–17&lt;/a&gt; (328 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Club_de_Regatas_Vasco_da_Gama"&gt;Club de Regatas Vasco da Gama&lt;/a&gt; (324 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/A_Impostora"&gt;A Impostora&lt;/a&gt; (320 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Copa_das_Confederações_FIFA_de_2017"&gt;Copa das Confederações FIFA de 2017&lt;/a&gt; (313 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Sporting_Clube_de_Portugal"&gt;Sporting Clube de Portugal&lt;/a&gt; (303 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/The_Voice_Portugal_(5.ª_edição"&gt;The Voice Portugal (5.ª edição)&lt;/a&gt;) (299 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Grey&amp;#39;s_Anatomy"&gt;Grey's Anatomy&lt;/a&gt; (288 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Agarra_a_Música"&gt;Agarra a Música&lt;/a&gt; (288 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Maia"&gt;Maia&lt;/a&gt; (275 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Lista_de_prêmios_e_indicações_recebidos_por_Anitta"&gt;Lista de prêmios e indicações recebidos por Anitta&lt;/a&gt; (271 edições)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;No caso do brasil, adaptando o script, a listagem é a seguinte:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/2017_na_televisão_brasileira"&gt;2017 na televisão brasileira&lt;/a&gt; (1503 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Big_Brother_Brasil_17"&gt;Big Brother Brasil 17&lt;/a&gt; (1367 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/A_Fazenda:_Nova_Chance"&gt;A Fazenda: Nova Chance&lt;/a&gt; (1234 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2017_-_Série_A"&gt;Campeonato Brasileiro de Futebol de 2017 - Série A&lt;/a&gt; (960 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2017_-_Série_B"&gt;Campeonato Brasileiro de Futebol de 2017 - Série B&lt;/a&gt; (768 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Operação_Lava_Jato"&gt;Operação Lava Jato&lt;/a&gt; (189 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/A_Força_do_Querer"&gt;A Força do Querer&lt;/a&gt; (749 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Miss_Brasil_2017"&gt;Miss Brasil 2017&lt;/a&gt; (730 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2017_-_Série_D"&gt;Campeonato Brasileiro de Futebol de 2017 - Série D&lt;/a&gt; (641 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Temporada_do_Sport_Club_Corinthians_Paulista_de_2017"&gt;Temporada do Sport Club Corinthians Paulista de 2017&lt;/a&gt; (633 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Temporada_do_Clube_de_Regatas_do_Flamengo_de_2017"&gt;Temporada do Clube de Regatas do Flamengo de 2017&lt;/a&gt; (612 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_de_2017"&gt;Copa do Brasil de Futebol de 2017&lt;/a&gt; (581 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Figueirense_Futebol_Clube"&gt;Figueirense Futebol Clube&lt;/a&gt; (556 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Copa_do_Nordeste_de_Futebol_de_2017"&gt;Copa do Nordeste de Futebol de 2017&lt;/a&gt; (556 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Os_Dias_Eram_Assim"&gt;Os Dias Eram Assim&lt;/a&gt; (531 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Olavo_de_Carvalho"&gt;Olavo de Carvalho&lt;/a&gt; (230 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Exathlon_Brasil"&gt;Exathlon Brasil&lt;/a&gt; (511 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Nenê_(futebolista"&gt;Nenê (futebolista)&lt;/a&gt;) (510 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Ouro_Verde_(telenovela"&gt;Ouro Verde (telenovela)&lt;/a&gt;) (507 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Resultados_do_primeiro_turno_do_Campeonato_Brasileiro_de_Futebol_de_2017_-_Série_A"&gt;Resultados do primeiro turno do Campeonato Brasileiro de Futebol de 2017 - Série A&lt;/a&gt; (502 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Associação_Chapecoense_de_Futebol"&gt;Associação Chapecoense de Futebol&lt;/a&gt; (486 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Barreiras"&gt;Barreiras&lt;/a&gt; (482 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Pega_Pega"&gt;Pega Pega&lt;/a&gt; (478 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2017_-_Série_C"&gt;Campeonato Brasileiro de Futebol de 2017 - Série C&lt;/a&gt; (469 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Governo_Michel_Temer"&gt;Governo Michel Temer&lt;/a&gt; (159 edições)&lt;/li&gt;
+&lt;/ol&gt;
+</content></entry><entry><title>Os artigos mais editados em 2017: Autárquicas, tv, tv, Brasileirão e Eurovisão.</title><link href="https://alchimista.pt/blog/os-artigos-mais-editados-em-2017-autarquicas-tv-tv-brasileirao-e-eurovisao/" rel="alternate"/><updated>2017-12-27T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:b994fd4e-3470-3da9-8e9f-28c5399ac7f2</id><content type="html">&lt;p&gt;&lt;strong&gt;&lt;em&gt;Política, televisão e futebol são os temas mais editados em 2017.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt; E há um editor a tentar elevar Dostoiévski a destacado!&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Eleições_autárquicas_portuguesas_de_2017"&gt;Eleições autárquicas portuguesas de 2017&lt;/a&gt; (2063 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/2017_na_televisão_brasileira"&gt;2017 na televisão brasileira&lt;/a&gt; (1503 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Big_Brother_Brasil_17"&gt;Big Brother Brasil 17&lt;/a&gt; (1367 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Miss_Universo_2017"&gt;Miss Universo 2017&lt;/a&gt; (1289 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/A_Fazenda:_Nova_Chance"&gt;A Fazenda: Nova Chance&lt;/a&gt; (1234 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2017_-_Série_A"&gt;Campeonato Brasileiro de Futebol de 2017 - Série A&lt;/a&gt; (960 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/The_Leftovers"&gt;The Leftovers&lt;/a&gt; (932 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Lista_de_episódios_de_Steven_Universe"&gt;Lista de episódios de Steven Universe&lt;/a&gt; (927 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Fiódor_Dostoiévski"&gt;Fiódor Dostoiévski&lt;/a&gt; (881 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Festival_Eurovisão_da_Canção_2018"&gt;Festival Eurovisão da Canção 2018&lt;/a&gt; (847 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Recordes_da_Copa_do_Mundo_FIFA"&gt;Recordes da Copa do Mundo FIFA&lt;/a&gt; (789 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2017_-_Série_A1"&gt;Campeonato Paulista de Futebol de 2017 - Série A1&lt;/a&gt; (773 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2017_-_Série_B"&gt;Campeonato Brasileiro de Futebol de 2017 - Série B&lt;/a&gt; (768 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Operação_Lava_Jato"&gt;Operação Lava Jato&lt;/a&gt; (751 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Lista_de_episódios_de_Miraculous"&gt;Lista de episódios de Miraculous&lt;/a&gt; (750 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/A_Força_do_Querer"&gt;A Força do Querer&lt;/a&gt; (749 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Miss_Brasil_2017"&gt;Miss Brasil 2017&lt;/a&gt; (730 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Santuário_de_Fátima"&gt;Santuário de Fátima&lt;/a&gt; (676 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Soy_Luna"&gt;Soy Luna&lt;/a&gt; (675 edições)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Loona_(banda"&gt;Loona (banda)&lt;/a&gt;) (670 edições)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Os dados relativos a 2016 podem ser vistos em &lt;a href="http://bitsebots.blogs.sapo.pt/televisao-politica-e-futebol-ocupam-4117"&gt;Televisão, política e Futebol ocupam lugares cimeiros nos artigos mais editados da Wikipédia Lusófona&lt;/a&gt;&lt;/p&gt;
+</content></entry><entry><title>Televisão, política e Futebol ocupam lugares cimeiros nos artigos mais editados da Wikipédia Lusófona</title><link href="https://alchimista.pt/blog/televisao-politica-e-futebol-ocupam-lugares-cimeiros-nos-artigos-mais-editados-da-wikipedia-lusofona/" rel="alternate"/><updated>2017-12-27T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:e8355030-41c5-349d-9de7-5c097b4705e9</id><content type="html">&lt;p&gt;Diáriamente, os editores da Wikipédia fazem milhares de edições para manter e expandir os conteúdos da wikipédia, e 2016 não fugiu à regra. Este exército de voluntários criou cerca de 50 000 novos artigos no último ano, terminando o ano com cerca de 950 000 artigos no domínio principal. Aqui apresentamos a lista dos 50 artigos mais editados em 2016 na Wikipédia Lusófona, com artigos relacionados com televisão, desporto e política a destacarem-se.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;O &lt;em&gt;impeachment&lt;/em&gt; de Dilma Rousseff intrometeu-se num top 10 dividido entre tv e futebol, com 5 artigos relativos ao desporto rei a dividirem essa classificativa com 4 sobre tv. &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Lista_de_episódios_de_Steven_Universe"&gt;Lista de episódios de Steven Universe&lt;/a&gt; 2431 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/2016_na_televisão"&gt;2016 na televisão&lt;/a&gt; 1385 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Processo_de_impeachment_de_Dilma_Rousseff"&gt;Processo de impeachment de Dilma Rousseff&lt;/a&gt; 1226 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2016_-_Série_A"&gt;Campeonato Brasileiro de Futebol de 2016 - Série A&lt;/a&gt; 1163 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Europeu_de_Futebol_de_2016"&gt;Campeonato Europeu de Futebol de 2016&lt;/a&gt; 1106 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Temporada_do_São_Paulo_Futebol_Clube_de_2016"&gt;Temporada do São Paulo Futebol Clube de 2016&lt;/a&gt; 1018 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Êta_Mundo_Bom!"&gt;Êta Mundo Bom!&lt;/a&gt; 1010 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Big_Brother_Brasil_16"&gt;Big Brother Brasil 16&lt;/a&gt; 968 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Os_Under-Undergrounds"&gt;Os Under-Undergrounds&lt;/a&gt; 966 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2016_-_Série_D"&gt;Campeonato Brasileiro de Futebol de 2016 - Série D&lt;/a&gt; 952 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Operação_Lava_Jato"&gt;Operação Lava Jato&lt;/a&gt; 944 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Bangtan_Boys"&gt;Bangtan Boys&lt;/a&gt; 907 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Lista_de_episódios_de_One_Piece"&gt;Lista de episódios de One Piece&lt;/a&gt; 906 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Temporada_do_Club_de_Regatas_Vasco_da_Gama_de_2016"&gt;Temporada do Club de Regatas Vasco da Gama de 2016&lt;/a&gt; 893 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_de_2016"&gt;Copa do Brasil de Futebol de 2016&lt;/a&gt; 882 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Lista_de_filmes_de_maior_bilheteria"&gt;Lista de filmes de maior bilheteria&lt;/a&gt; 880 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Paysandu_Sport_Club"&gt;Paysandu Sport Club&lt;/a&gt; 859 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Temporada_de_Fórmula_1_de_2016"&gt;Temporada de Fórmula 1 de 2016&lt;/a&gt; 858 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/A_Quinta:_O_Desafio"&gt;A Quinta: O Desafio&lt;/a&gt; 783 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Yo_soy_Franky"&gt;Yo soy Franky&lt;/a&gt; 765 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Haja_Coração"&gt;Haja Coração&lt;/a&gt; 761 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Secret_Story_-_Casa_dos_Segredos_(6.ª_edição"&gt;Secret Story - Casa dos Segredos (6.ª edição)&lt;/a&gt;) 761 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Sandy"&gt;Sandy&lt;/a&gt; 760 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Copa_União"&gt;Copa União&lt;/a&gt; 749 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2016_-_Série_A1"&gt;Campeonato Paulista de Futebol de 2016 - Série A1&lt;/a&gt; 738 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2016_-_Série_B"&gt;Campeonato Brasileiro de Futebol de 2016 - Série B&lt;/a&gt; 732 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Velho_Chico_(telenovela"&gt;Velho Chico (telenovela)&lt;/a&gt;) 729 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Totalmente_Demais_(telenovela"&gt;Totalmente Demais (telenovela)&lt;/a&gt;) 727 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Santa_Cruz_Futebol_Clube"&gt;Santa Cruz Futebol Clube&lt;/a&gt; 724 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Lista_de_líderes_em_home_runs_da_Major_League_Baseball"&gt;Lista de líderes em home runs da Major League Baseball&lt;/a&gt; 715 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Steven_Universe"&gt;Steven Universe&lt;/a&gt; 703 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_1987"&gt;Campeonato Brasileiro de Futebol de 1987&lt;/a&gt; 692 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Seleção_Portuguesa_de_Futebol"&gt;Seleção Portuguesa de Futebol&lt;/a&gt; 691 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Túlio_Maravilha"&gt;Túlio Maravilha&lt;/a&gt; 688 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Copa_Libertadores_da_América_de_2016"&gt;Copa Libertadores da América de 2016&lt;/a&gt; 658 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/BLACKPINK_(banda"&gt;BLACKPINK (banda)&lt;/a&gt;) 646 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Olímpicos_de_Verão_de_2016"&gt;Brasil nos Jogos Olímpicos de Verão de 2016&lt;/a&gt; 646 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Lista_de_jogadores_de_voleibol_do_Brasil"&gt;Lista de jogadores de voleibol do Brasil&lt;/a&gt; 643 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/TWICE"&gt;TWICE&lt;/a&gt; 637 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Real_Madrid_Club_de_Fútbol"&gt;Real Madrid Club de Fútbol&lt;/a&gt; 619 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Seleção_Brasileira_de_Futebol"&gt;Seleção Brasileira de Futebol&lt;/a&gt; 616 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Miss_Universo_2016"&gt;Miss Universo 2016&lt;/a&gt; 613 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Clássico_das_Multidões_(Recife"&gt;Clássico das Multidões (Recife)&lt;/a&gt;) 612 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/2016"&gt;2016&lt;/a&gt; 598 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Spider-Man:_Homecoming"&gt;Spider-Man: Homecoming&lt;/a&gt; 596 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Copa_São_Paulo_de_Futebol_Júnior_de_2016"&gt;Copa São Paulo de Futebol Júnior de 2016&lt;/a&gt; 596 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2016_-_Série_C"&gt;Campeonato Brasileiro de Futebol de 2016 - Série C&lt;/a&gt; 593 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Eleição_municipal_de_São_Paulo_em_2016"&gt;Eleição municipal de São Paulo em 2016&lt;/a&gt; 584 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/Copa_Libertadores_da_América_de_2017"&gt;Copa Libertadores da América de 2017&lt;/a&gt; 583 edições&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pt.wikipedia.org/wiki/The_Voice_Portugal_(4.ª_edição"&gt;The Voice Portugal (4.ª edição)&lt;/a&gt;) 577 edições&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;n.d.r. Este artigo era suposto ter sido publicado no inicio do ano de 2017, tendo ficado como rascunho, provavelmente aguardando a adição de mais informações. Uma vez que não faz muito sentido perder mais tempo, desde já é publicado sem revisão completa.&lt;/p&gt;
+</content></entry><entry><title>Presidenciais 2016 em Portugal na Wikipédia</title><link href="https://alchimista.pt/blog/presidenciais-2016-em-portugal-na-wikipedia/" rel="alternate"/><updated>2016-01-26T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:39e4fe97-2e9d-351e-b57e-5fa402d5f13e</id><content type="html">&lt;p&gt;Este último fim de semana decorreram as eleições Presidenciais em Portugal, e conforme a tradição, o que foi escrito ao longo do período de pré-campanha nas páginas da wiki tiveram relevo. Dai surgiu a curiosidade de tentar perceber o efeito eleições &amp;lt;-&amp;gt; wikipédia, e neste primeiro tópico começo a debruçar-me sobre as visualizações, aproveitando a nova &lt;a href="https://wikitech.wikimedia.org/wiki/Analytics/PageviewAPI"&gt;API RESTBase&lt;/a&gt; que fornece os dados das visualizações dos artigos, de uma forma mais aperfeiçoada em relação à ferramenta que aparece no histórico das páginas, o &lt;a href="http://stats.grok.se/"&gt;http://stats.grok.se/&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;    Os primeiros dados são interessantes, começando a análise a 10 de Outubro do ano passado temos o gráfico seguinte:&lt;/p&gt;
+&lt;p&gt; Nos primeiros dias ainda se apanha um pouco da entorpia causada pelas eleições,com as visualizações a estabilizarem até meio de Dezembro, e a partir dessa altura temos outra vizualização mais pormenorizada na figura seguinte.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;    O primeiro grande pico de visualizações ocorreu pelo dia 17, curiosamente no dia em que Marisa Matias formaliza a candidatura há o referido pico, onde Sampaio da Nóvoa tem grande destaque. Na sema seguinte, logo nos dias posteriores ao Natal Marisa Matias e Sampaio da Nóvoa têm mais um pico de visualizações, com Marisa Matias a destacar-se com o dobro das visualizações, que vão acalmando com o aproximar da passagem de ano. Sobressai igualmente que no periodo de campanha eleitoral, a visualização dos candidatos aumentou significativamente, com as visualizações de Sampaio da Nóvoa em grande destaque.&lt;/p&gt;
+&lt;p&gt;    Curiosamente o artigo sobre Marcelo Rebelo de Sousa, que acabou por vencer as presidenciais, apresentou valores de vizualizações muito discretas comparando com os outros candidatos mais mediáticos, e o artigo de Maria de Belém teve valores de visualizações discretos. Esta disparidade pode dever-se à maior ou menor penetração nas faixas mais jovens, onde a internet tem um papel mais preponderante, mas é algo difícil de comprovar.&lt;/p&gt;
+&lt;p&gt;    Edgar Silva formalizou a sua candidatura no dia 7 de dezembro de 2015, e a sua página foi criada somente 3 dias depois. Até ao dia 10 de Dezembro de 2015, a página Edgar Silva era um &lt;a href="https://pt.wikipedia.org/w/index.php?title=Edgar_Silva&amp;amp;diff=44164727&amp;amp;oldid=13933738"&gt;redirecionamento&lt;/a&gt; para  &lt;a href="https://pt.wikipedia.org/wiki/Edgar_Bruno_Silva"&gt;Edgar Bruno Silva&lt;/a&gt;, "um futebolista brasileiro que actua como atacante, atualmente defende o Al Shabab Al Arabi Club."&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;[Notas técnicas: Jorge Sequeira e Cândido Ferreira, ambos candidatos, não surgem na análise por até à data não terem artigo da wikipédia.&lt;/p&gt;
+&lt;p&gt;    A análise aqui feita é uma primeira abordagem e baseia-se em dados publicos disponibilizados pela Fundação Wikimédia relativa aos artigos. ]&lt;/p&gt;
+</content></entry><entry><title>Tutorial de pywikipediabot - IV</title><link href="https://alchimista.pt/blog/tutorial-de-pywikipediabot-iv/" rel="alternate"/><updated>2013-01-18T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:a8ce3b9d-0aab-3250-ab68-61c1ac878bfe</id><content type="html">&lt;p&gt;No &lt;a href="http://blogs.sapo.pt"&gt;wikivoyage.org&lt;/a&gt; houve &lt;a href="http://pt.wikivoyage.org/wiki/Wikivoyage:Tarefas"&gt;necessidade&lt;/a&gt; de mover uma enorme quantidade de páginas que estavam no formato "JAMGuides:" para "Wikivoyage:", não deixando para trás redirecionamentos, algo que se revelou extremamente simples. O pormenor foi a flag temporária de administrador que o bot recebeu, para poder não deixar redirecionamentos, pois isso é basicamente uma eliminação automática dos mesmos. Como o projecto tem ainda poucas páginas, e era uma operação básica, a listagem das páginas foi obtida pela lista de páginas totais no domínio principal, caso contrário teria de ser usada uma outra opção, e, além do mais, a opção mais lógica, que é a busca por páginas começadas por uma determinada string não estava a funcionar correctamente, portanto seguiu-se esta via. O script em sí é básico, e creio, facilmente entendível:&lt;/p&gt;
+&lt;p&gt;  &lt;/p&gt;
+&lt;pre&gt;&lt;code class="lang-python"&gt;#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+
+import wikipedia as pywikibot
+import pagegenerators
+
+
+def main():
+
+    # Definir o site, e obter a listagem de todas as páginas do domínio principal.
+    site = pywikibot.getSite(&amp;quot;pt&amp;quot;,&amp;quot;wikivoyage&amp;quot;)
+    gen = pagegenerators.AllpagesPageGenerator(site=site,includeredirects=False)
+    for i in gen:
+
+        # Aqui filtramos os títulos que começam por &amp;quot;JAMGuides&amp;quot;, separando primeiro
+
+        # o título tendo por base o &amp;quot;:&amp;quot;, e, caso tenha o &amp;quot;:&amp;quot;, verificar se antes da ocorrência
+
+        # o texto é &amp;quot;JAMGuides&amp;quot;.
+        if i.title().split(&amp;quot;:&amp;quot;)[0] == u&amp;#39;JAMGuides&amp;#39;:
+
+            # Criação do novo título, a segunda parte é igual, logo compõem-se o novo título fácilmente
+            ntitle = u&amp;quot;Wikivoyage:%s&amp;quot; % i.title().split(&amp;quot;:&amp;quot;)[1]
+            print u&amp;quot;old title: &amp;quot;, i.title(), u&amp;quot; |---&amp;gt;  new title: &amp;quot;, ntitle, u&amp;quot; |--&amp;gt; afluentes: &amp;quot;
+            try:
+
+                # E por fim move-se a página para o novo título.
+                i.move(ntitle, leaveRedirect=False, reason=u&amp;quot;[[Wikivoyage:BOT|BOT]]: A mover páginas para título correcto.&amp;quot;)
+            except:
+                print u&amp;quot;error&amp;quot;
+        else:
+            pass
+
+if __name__ == &amp;quot;__main__&amp;quot;:
+    try:
+        main()
+    finally:
+        pywikibot.stopme()
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;a href="http://blogs.sapo.pt"&gt;https://github.com/alchimista/pywikipedia-tutorial&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+</content></entry><entry><title>Tutorial de pywikipediabot - III</title><link href="https://alchimista.pt/blog/tutorial-de-pywikipediabot-iii/" rel="alternate"/><updated>2012-09-20T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:f1047ec1-5e6a-3062-a189-ef14c61b783c</id><content type="html">&lt;p&gt;Neste tópico abordaremos outras funcionalidades interessantes do pywikipediabot, nomeadamente a obtenção no namespace de uma página, quer no formato numérico, quer no nome do namespace. Veremos igualmente como obter o título da página principal, ou seja, por exemplo no caso wikipedia:Ajuda/edição, obter wikipedia:Ajuda, ou então somente Ajuda. Há outras formas de filtrar os artigos, por exemplo, se apenas pretendesse-mos os artigos do domínio wikipéda da categoria !Robótica, o módulo pagegenerators tem opções para isso, mas para já, iremos aumentando a complexidade aos poucos.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Informação sobre os namespaces pode ser encontrada em &lt;a href="http://www.mediawiki.org/wiki/Manual:Namespace"&gt;Mediawiki.org:Manual:Namespaces&lt;/a&gt;, ou &lt;a href="http://www.mediawiki.org/wiki/Namespaces"&gt;Mediawiki.org:Namespaces&lt;/a&gt;. Nos projectos locais é frequente usarem para além dos namespaces padrão, formas personalisadas, e, na wikipédia Lusófona por exemplo, a documentação pode ser encontrada em &lt;a href="http://pt.wikipedia.org/wiki/Wikip%C3%A9dia:Dom%C3%ADnio"&gt;Wikipédia:Domínio&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;pre&gt;&lt;code class="lang-python"&gt;#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+#
+#      
+#      (C) 2012 Alchimista &amp;lt;alchimistawp@gmail.com&amp;gt;
+#        
+#       Distributed under the terms of the GNU GPL license.
+
+import sys, os
+
+import wikipedia
+import catlib
+import pagegenerators
+
+def main():
+    site = wikipedia.Site(&amp;quot;pt&amp;quot;, &amp;quot;wikipedia&amp;quot;)
+    cat = catlib.Category(site, u&amp;quot;!Robótica&amp;quot;)
+    &amp;#39;&amp;#39;&amp;#39; Como explicado anteriormente, temos definido o site e a categoria
+        podendo então passar-mos a obter a listagem das páginas,
+        onde desta vez usaremos o pagegenerators. Uma opção mais rápida será
+        usar igualmente o preloadingGen, bastando para isso
+        fazer algo como 
+        pages = pagegenerators.PreloadingGenerator(pagegenerators.CategorizedPageGenerator(cat))
+        Isto faz com que as páginas sejam carregadas no início, ao contrário
+        do script actual, que carrega à medida que forem necessárias. 
+    &amp;#39;&amp;#39;&amp;#39;
+    pages = pagegenerators.CategorizedPageGenerator(cat)
+    for page in pages:
+        &amp;#39;&amp;#39;&amp;#39;Agora que temos a iteração vamos primeiro obter o título
+        &amp;#39;&amp;#39;&amp;#39;
+        print page.title()
+
+        &amp;#39;&amp;#39;&amp;#39; Com o page.namespace() obtemos o namespace da página
+            embora no formato canonico, ou seja, número. Para obter
+            o nome do namespace, fazemos o site.namespace().
+            Para fazer tudo junto, basta substituir as duas linhas por
+            namespace = site.namespace(page.namespace())
+        &amp;#39;&amp;#39;&amp;#39;
+
+        pageNamespaceNumber = page.namespace()
+        namespace = site.namespace(pageNamespaceNumber)
+        if namespace == u&amp;quot;Ajuda&amp;quot;:
+            &amp;#39;&amp;#39;&amp;#39; Aqui filtramos as páginas que pertencem ao namespace Ajuda
+                e obteremos o nome do namespace, assim como as predefinições
+                contidas nas páginas. &amp;#39;&amp;#39;&amp;#39;
+            print len(page.get())
+            print u&amp;quot;namespace: &amp;quot;, site.namespace(page.namespace())
+            print u&amp;quot;templates: &amp;quot;, page.templates()
+        elif namespace == u&amp;quot;Wikipédia&amp;quot;:
+            &amp;#39;&amp;#39;&amp;#39; Neste bloco, apenas os artigos do namespace wikipédia são filtrados,
+                e obteremos o namespage e o título do artigo, sem namespace ou subpáginas
+                (resumidamente, o título do artigo principal)
+            &amp;#39;&amp;#39;&amp;#39;
+            print u&amp;quot;namespace: &amp;quot;, site.namespace(page.namespace())
+            print u&amp;quot;Página principal (título sem subpágina): &amp;quot;, page.sectionFreeTitle()
+            print u&amp;quot;Página principal sem título nem namespace: &amp;quot;, page.title(withNamespace=False)
+
+
+if __name__ == &amp;quot;__main__&amp;quot;:
+    try:
+        main()
+    finally:
+        wikipedia.stopme()
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;a href="https://github.com/alchimista/pywikipedia-tutorial"&gt;https://github.com/alchimista/pywikipedia-tutorial&lt;/a&gt;&lt;/p&gt;
+</content></entry><entry><title>Tutorial de pywikipediabot - II</title><link href="https://alchimista.pt/blog/tutorial-de-pywikipediabot-ii/" rel="alternate"/><updated>2012-09-19T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:f0ba5574-b417-37c5-a443-1f53be471b88</id><content type="html">&lt;p&gt;No &lt;a href="http://bitsebots.blogs.sapo.pt/1939.html"&gt;primeiro post&lt;/a&gt; vimos como de uma forma básica se pode obter o conteúdo de uma página. Infelizmente, na sua utilização tradicional, os bots são utilizados para edições massiças, ou então para obter informação de um grande número de páginas pelo que o script anterior não nos seve, então vamos interagir com categorias. Há um pormenor importante a realçar: caso se trate de obter informação de um grande número de páginas, é extremamente aconselhado usar dumps, que podem ser obtidos em &lt;a href="http://dumps.wikimedia.org/"&gt;http://dumps.wikimedia.org/&lt;/a&gt;,por exemplo. Mais informação pode ser obtida em &lt;a href="http://meta.wikimedia.org/wiki/Data_dumps"&gt;Meta:Data dumps&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;No script seguinte, contaremos os artigos de uma categoria. Obteremos o título dos artigos, e contaremos os elementos. Relativamente ao script do primeiro post, o código ficará dentro de uma definição ( def main()) para tirar-mos vantagem do wikipedia.stopme(), que basicamente informa o servidor de que o script fez o seu trabalho, interrompendo a ligação.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;pre&gt;&lt;code class="lang-python"&gt;#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+#
+#      
+#      (C) 2012 Alchimista &amp;lt;alchimistawp@gmail.com&amp;gt;
+#        
+#       Distributed under the terms of the GNU GPL license.
+
+import sys, os
+
+import wikipedia
+import catlib
+import pagegenerators
+
+def main():
+    &amp;#39;&amp;#39;&amp;#39; Esta é a def onde o nosso script vai estar &amp;#39;&amp;#39;&amp;#39;
+
+    site = wikipedia.Site(&amp;quot;pt&amp;quot;, &amp;quot;wikipedia&amp;quot;) # definimos que o site é a pt.wp
+
+    &amp;#39;&amp;#39;&amp;#39;De seguida, definimos a categoria Ambiente
+     e obtemos a listagem dos títulos dos artigos.
+     Na demonstração o código está por extenso para
+     mais fácil percepção, na prática, bastaria
+     pages = catlib.Category(site, u&amp;quot;Ambiente&amp;quot;).articles()
+     para se obter a listagem     
+    &amp;#39;&amp;#39;&amp;#39;
+    cat = catlib.Category(site, u&amp;quot;Ambiente&amp;quot;) # Aqui definimos a categoria Ambiente. 
+    catList = cat.articlesList()
+
+
+    &amp;#39;&amp;#39;&amp;#39;Agora que temos uma listagem,
+     e antes de contar os elementos,
+     vamos ver os títulos que constam na catList.
+
+     Esta abordagem serve bem para ilustrar este exemplo,
+     caso fosse para interagir directamente com os artigos,
+     como veremos noutro post, há abordagens mais eficientes.
+
+     O primeiro print, ou seja, no caso o objecto page,
+     é um objecto python, enquanto que o segundo print,
+     o do page.title(), já tem o formato de unicode.
+    &amp;#39;&amp;#39;&amp;#39;
+
+    for page in catList:
+        print u&amp;quot;página (objecto):&amp;quot;, page
+        print u&amp;quot;Título da página: &amp;quot;, page.title() # mostra o título do artigo
+
+
+    &amp;#39;&amp;#39;&amp;#39; Por fim, fazemos a contagem dos artigos &amp;#39;&amp;#39;&amp;#39;
+
+    print u&amp;quot;\n Nº de artigos na categoria: &amp;quot;, len(catList)
+
+if __name__ == &amp;quot;__main__&amp;quot;:
+    try:
+        main()
+    finally:
+        wikipedia.stopme()
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;a href="https://github.com/alchimista/pywikipedia-tutorial"&gt;https://github.com/alchimista/pywikipedia-tutorial&lt;/a&gt;&lt;/p&gt;
+</content></entry><entry><title>Tutorial de pywikipediabot - I</title><link href="https://alchimista.pt/blog/tutorial-de-pywikipediabot-i/" rel="alternate"/><updated>2012-09-19T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:4fab304e-b296-3cd5-bf66-66406bd937ce</id><content type="html">&lt;p&gt;Não há muitos developers de bots na pt.wp, na verdade, contam-se pelos dedos das mãos aqueles que criam regularmente scripts próprios. A verdade é que nunca houve um grupo activo dedicado ao pywp, contrariamente por exemplo, ao que acontece com os gadjects, ou scripts em javascript.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Com isso em mente, há há agum tempo que planeio criar um tutorial para que os primeiros passos sejam mais fáceis, pois a verdade é que não há propriamente um ponto de partida que contenha informação suficientemente desenvolvida para que possa ser um verdadeiro manual introdutório. Enquanto não arranjo tempo e vontade para escrever um manual explicativo e bem estruturado, espero ir colocando aqui informações avulsas que possam ajudar, e, quem sabe, no final compilar tudo num tutorial final, na wikipédia.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Pois bem, o primeiro exemplo de um script pywp terá como finalidade colocar um texto numa página da wikipédia. Estes primeiros passos vão ser explicados com mais detalhe, porque a verdade é que na esmagadora maioria dos meus scripts, o pywp ocupa apenas uma pequena parte, e é sensivelmente sempre a mesma, ou seja, para as tarefas do quotidiano, conhecer meia dúzia de classes e definições é quanto baste para criar scripts úteis no dia a dia wikipédico.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;No script seguinte, vamos obter o texto de &lt;a href="http://pt.wikipedia.org/wiki/Wikip%C3%A9dia:P%C3%A1gina_de_testes/4"&gt;Wikipédia:Página de testes/4&lt;/a&gt;  e substitui-lo por "Olá Mundo! Isto é um teste de edição :D". Presume-se que tenham conhecimentos básicos de python, caso haja dificuldade em compreender algo, a secção de comentários está á disposição.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;pre&gt;&lt;code class="lang-python"&gt;#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+#
+#       
+#       (C) 2012 Alchimista &amp;lt;alchimistawp@gmail.com&amp;gt;
+#         
+#        Distributed under the terms of the GNU GPL license.
+
+import sys, os
+
+try:
+    sys.path.append(os.environ[&amp;#39;HOME&amp;#39;] + &amp;#39;/wp/bots/pywikipedia&amp;#39;)
+except:
+    pass
+
+&amp;#39;&amp;#39;&amp;#39; 
+ Primeiro importamos o módulo wikipedia, o qual nos trará as soluções mais básicas,
+ e ao mesmo tempo grande parte das que normalmente são necessárias para interagir com
+ o mediawiki. &amp;#39;&amp;#39;&amp;#39;
+
+import wikipedia
+
+&amp;#39;&amp;#39;&amp;#39; O primeiro passo antes de interagir com a API do mediawiki, é definir
+qual o projecto/site com que estamos a lidar, para isso usamos:
+&amp;#39;&amp;#39;&amp;#39;
+site= wikipedia.Site(&amp;quot;pt&amp;quot;, &amp;quot;wikipedia&amp;quot;) # definimos que o site é a pt.wp
+
+&amp;#39;&amp;#39;&amp;#39; Agora, vamos estabelecer as definições de uma página, neste caso,
+ a página de testes/4: &amp;#39;&amp;#39;&amp;#39;
+
+wpage = wikipedia.Page(site, u&amp;quot;wikipédia:Página de testes/4&amp;quot;)
+
+&amp;#39;&amp;#39;&amp;#39; Agora que definimos a página, vamos obter o texto da página: &amp;#39;&amp;#39;&amp;#39;
+wpagetext = wpage.get()
+
+print wpagetext # print ao conteúdo da página
+
+&amp;#39;&amp;#39;&amp;#39; Tendo o conteúdo, e ignorando-o por completo, vamos então substituir
+ por um novo texto.
+&amp;#39;&amp;#39;&amp;#39;
+newtext = u&amp;quot;Olá Mundo! Isto é um teste de edição :D&amp;quot; # definimos o novo texto
+
+wikipedia.showDiff(wpagetext, newtext) # mostra o diferencial da edição sem salvar
+&lt;/code&gt;&lt;/pre&gt;
+</content></entry><entry><title>Aleth Bot no top 10 de bots com mais edições da Wikipédia Lusófona</title><link href="https://alchimista.pt/blog/aleth-bot-no-top-10-de-bots-com-mais-edicoes-da-wikipedia-lusofona/" rel="alternate"/><updated>2012-06-02T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:d001d194-b898-3a32-a33e-012c846bc11a</id><content type="html">&lt;p&gt;Recentemente constactei uma agradável surpresa, a &lt;a href="http://pt.wikipedia.org/wiki/Usu%C3%A1ria:Aleth_Bot"&gt;Aleth_Bot&lt;/a&gt; encontra-se já listada no top 10 dos bots com mais edições de sempre da &lt;a href="http://pt.wikipedia.org"&gt;Wikipédia Lusófona&lt;/a&gt;, e se tiver-mos em conta bots operados por operadores locais, está em 4º Lugar.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;A lista é liderada pelo &lt;a href="http://pt.wikipedia.org/wiki/Usu%C3%A1rio%28a%29:Rei-bot"&gt;Rei-Bot&lt;/a&gt;, que apesar de não editar desde Setembro de 2010, conta com &lt;a href="http://toolserver.org/~alchimista/stats.php?user=Rei-bot&amp;amp;language=pt"&gt;1137298&lt;/a&gt; edições, e é operado pelo &lt;a href="http://pt.wikipedia.org/wiki/Usu%C3%A1rio:Rei-artur"&gt;Rei Artur&lt;/a&gt;. Tanto o bot como o operador sã figuras mais do que históricas, autênticas lendas vivas.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;No que toca à Aleth, são &lt;a href="http://toolserver.org/%7Ealchimista/stats.php?user=Aleth%20Bot&amp;amp;language=pt"&gt;356797&lt;/a&gt; edições repartidas por várias tarefas, todas elas efectuadas por scripts desenvolvidos específicamente para a pt.wp, e que rodam de forma totalmente autónoma no &lt;a href="https://wiki.toolserver.org"&gt;Toolserver&lt;/a&gt;, aproveitando os recurosos disponibilizados, especialmente os de &lt;a href="https://wiki.toolserver.org/view/Job_scheduling"&gt;Job scheduling&lt;/a&gt;. Para se ter noção da relativa complexidade de manutenção, para além da manutenção dos scripts, são dois &lt;a href="http://en.wikipedia.org/wiki/Crontab"&gt;crontabs&lt;/a&gt;&lt;em&gt;,&lt;/em&gt; um para fazer correr os scripts de curta duração como o envio de mensagens ou arquivamento de páginas de discução, que corre num servidor normal, e outro crontab para controlar os scripts que irão correr por largos períodos, dias e afins.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Para estes scripts que necessitam correr por longos periodos, há um server próprio, que irá escolher qual o servidor com recursos disponíveis que irá acolher o script. Além disso, há sempre a necessidade de manter o consumo de recursos em níveis aceitáveis, manter o consumo de memória baixo, ou os mesmos irão parar ou apresentar erros, ou a memória física disponível.&lt;/p&gt;
+</content></entry><entry><title>Software produz texto sem intervenção humana</title><link href="https://alchimista.pt/blog/software-produz-texto-sem-intervencao-humana/" rel="alternate"/><updated>2011-09-14T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:0abcf5df-05b2-3b2b-9d08-04296b6543df</id><content type="html">&lt;p&gt;Hoje a imprensa faz eco de uma empresa que desenvolveu um software inovador, capaz de produzir textos sem intervenção humana. À primeira vista algo de extraordinário, mas na verdade algo já com larga tradição no mundo Wikipédico. Na versão Lusófona por exemplo, em 2004, um bot de seu nome &lt;a href="http://pt.wikipedia.org/wiki/Usu%C3%A1rio:Borg"&gt;Borg&lt;/a&gt; criou vários artigos de cidades brasileiras, ou ainda o &lt;a href="http://toolserver.org/~soxred93/pages/index.php?name=PCM&amp;amp;lang=pt&amp;amp;wiki=wikipedia&amp;amp;namespace=0&amp;amp;redirects=noredirects&amp;amp;getall=1"&gt;PCM&lt;/a&gt;. Apesar de pouca informação disponível sobre a façanha actual, aparentemente as diferenças entre o que se usa nos projectos wikimedia e o novo software, são basicamente de ordem mais técnica. Nos bots usados na wikipédia, a informação deve estar previamente estruturada, para que o esforço se concentre mais na criação do artigo em si, enquanto o novo software não tem necessidade desse pré-tratamento. Nada de anormal, afinal, se formos ver, o procedimento tem já uma história de mais de 5 anos na wikipédia, desenvolvido por voluntários, mas não deixa de ser interessante verificar como algo que pode ser considerado banal na wikipédia atinge proporções mediáticas desta magnitude.&lt;/p&gt;
+</content></entry><entry><title>Uma enciclopédia mantida por robôs</title><link href="https://alchimista.pt/blog/uma-enciclopedia-mantida-por-robos/" rel="alternate"/><updated>2011-01-27T00:00:00Z</updated><author><name>Alchimista</name></author><id>urn:uuid:5f6e8583-f831-36ed-88b9-760f0ec92879</id><content type="html">&lt;p&gt;Desconhecidos por muitos, especialmente por quem não conhece os bastidores da enciclopédia livre, os robôs, ou bots funcionam ininterruptamente em tarefas várias, para manter o mínimo de salubridade e operar em inúmeras alterações nas diversas páginas. Um dos mais conhecidos da wikipédia lusófona, até pela função que desempenha, é precisamente o &lt;a href="http://pt.wikipedia.org/wiki/Usu%C3%A1rio:Salebot"&gt;Salebot&lt;/a&gt;, o bot local que ajuda a combater os vandalismos. Infelizmente, na wikipédia lusófona as tarefas levadas a cabo por bots são ainda poucas quando comparadas com a en.wp, ou a de.wp, onde a comunidade de programadores e operadores de bot é relativamente maior, e onde novos scripts surgem com frequência. Basta verificar os &lt;a href="http://en.wikipedia.org/wiki/Wikipedia:Bots#Examples"&gt;exemplos que dão na documentação&lt;/a&gt; da en.wp, para constactar as diferenças. Mas enfim, aos poucos assistimos a um crescimento, embora não propriamente sustentado do número de robôs na wp.pt, embora limitados essencialmente ao uso do &lt;a href="http://pt.wikipedia.org/wiki/Wikipedia:AutoWikiBrowser"&gt;AWB&lt;/a&gt;, e para tarefas que muitas vezes poderiam ser efectuadas em conjunto, numa só edição.&lt;/p&gt;
+</content></entry></feed>

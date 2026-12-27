@@ -1,38 +1,38 @@
 <!doctype html>
-<html>
+<html lang="pt">
   <head>
-    <meta charset=utf-8>
+    <meta charset="utf-8">
     <meta name="referrer" content="no-referrer">
     
-    <title>Configuração de uma VPN FLUP no Ubuntu | Bits & Bots</title>
+    <title>Configuração de uma VPN FLUP no Ubuntu | Bits &amp; Bots</title>
     <link rel="stylesheet" href="/static/new_style.css" type="text/css">
     <link href="/feed.atom" rel="alternate" title="André Barbosa" type="application/atom+xml">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta property="title" content="Configuração de uma VPN FLUP no Ubuntu | Bits & Bots">
-    <meta property="og:title" content="Configuração de uma VPN FLUP no Ubuntu | Bits & Bots">
+    <meta property="title" content="Configuração de uma VPN FLUP no Ubuntu | Bits &amp; Bots">
+    <meta property="og:title" content="Configuração de uma VPN FLUP no Ubuntu | Bits &amp; Bots">
     <meta name="twitter:site" content="@alchimista">
-
     
   </head>
   <body>
-    <div class=container>
-      <div class=header>
+    <div class="container">
+      <div class="header">
         <a href="/"><b>Alchimista</b></a>
       </div>
-      <div class=navigation>
+      <div class="navigation">
         <ul>
-          <li><a href="/blog/">blog</a>
-          <li><a href="/projetos/">projects</a>
-          <li><a href="/sobre/">about</a>
+          <li><a href="/blog/">blog</a></li>
+          <li><a href="/projetos/">projects</a></li>
+          <li><a href="/sobre/">about</a></li>
+          <a href="/feed.atom" type="application/atom+xml">RSS</a>
+          
         </ul>
       </div>
-      <div class=body>
+      <div class="body">
         
   <h1 class="title">Configuração de uma VPN FLUP no Ubuntu</h1>
-
   <p class="date">Alchimista - Saturday, December 28, 2024</p>
 
-  <div class="body"><p><a title="Dylan Araps (GPLv3 <http://www.gnu.org/licenses/gpl-3.0.html> ou MIT <http://opensource.org/licenses/mit-license.php>), através da wiki Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/5/5b/VirtualBox_Ubuntu_23.10_10_12_2023_13_46_55.png"><img width="325" alt="André Barbosa e Waldir Pimenta, a caminho da Wikimania 2024" src="https://upload.wikimedia.org/wikipedia/commons/5/5b/VirtualBox_Ubuntu_23.10_10_12_2023_13_46_55.png"></a></p>
+  <p><a title="Dylan Araps (GPLv3 <http://www.gnu.org/licenses/gpl-3.0.html> ou MIT <http://opensource.org/licenses/mit-license.php>), através da wiki Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/5/5b/VirtualBox_Ubuntu_23.10_10_12_2023_13_46_55.png"><img width="325" alt="André Barbosa e Waldir Pimenta, a caminho da Wikimania 2024" src="https://upload.wikimedia.org/wikipedia/commons/5/5b/VirtualBox_Ubuntu_23.10_10_12_2023_13_46_55.png"></a></p>
 <p><br/>
 Recentemente precisei de consultar uns artigos científicos, e para tal necessitei de aceder através da VPN da FLUP em linux, algo que não se encontra documentado. Após várias tentativas frustradas de configuração, e até porque tinha já configurado o meu acesso à VPN da FEUP de forma simples, bastando seguir as <a href="https://www.up.pt/portal/pt/updigital/servicos/redes-conetividade/configuracao-manual-feup-ubuntu-pptp/">instruções fornecidas</a>, reparo que na documentação de configuração em windows, o nome usado para a ligação de exemplo é "<em>VPN FLUP SSTP</em>". Volto a abrir as instruções para a FEUP, e reparo que aí é usado o PPTP em vez do SSTP.
 <br/></p>
@@ -53,12 +53,24 @@ $ sudo apt install sstp-client</p>
 <p>e no menu identidade definimos o nome que pretendemos para a rede, adicionamos o gateway vpn.letras.up.pt e a credencial de acesso.</p>
 <p><a title="Alchimista, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, através da wiki Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/9/90/Ubuntu_SSTP_VPN_configuration_02.png"><img width="325" alt="Configuração de uma VPN SSTP em ubuntu" src="https://upload.wikimedia.org/wikipedia/commons/d/da/Ubuntu_SSTP_VPN_configuration_03.png"></a></p>
 <p>Clicamos em aplicar, e selecionamos a VPN. Na primeira ligação irá pedir a password da conta UP, e de seguida, a correr tudo bem, estamos ligados à VPN da FLUP.</p>
-</div>
 
+
+  
+    <p class="tags">
+      
+        <a class="tag" href="../tag/flup/">#FLUP</a>
+      
+        <a class="tag" href="../tag/ubuntu/">#Ubuntu</a>
+      
+        <a class="tag" href="../tag/vpn/">#VPN</a>
+      
+        <a class="tag" href="../tag/frustação/">#Frustação</a>
+      
+    </p>
   
 
       </div>
-      <div class=footer>
+      <div class="footer">
         <p>&copy; Copyright <span id="year">2026</span> Alchimista.</p>
         <p>
           Content licensed under the
@@ -74,26 +86,22 @@ $ sudo apt install sstp-client</p>
               <circle cx="4" cy="4" r="2" />
             </svg>
           </a>
-
           <a href="https://ciberlandia.pt/@Barbosa" target="_blank" rel="me noopener" aria-label="Mastodon">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M12 2c5 0 9 1 9 6v5c0 5-4 9-9 9s-9-4-9-9v-5c0-5 4-6 9-6z" />
               <path d="M8 10v3m8-3v3m-4-3v3" stroke-linecap="round" />
             </svg>
           </a>
-
           <a href="https://github.com/alchimista" target="_blank" rel="noopener" aria-label="GitHub">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M12 2a10 10 0 0 0-3 19c.5.1.7-.2.7-.5v-2c-3 .7-3.6-1.5-3.6-1.5-.5-1.2-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .8a2 2 0 0 1 .6-1.3c-2.4-.3-5-1.2-5-5.4a4.2 4.2 0 0 1 1.1-3c-.1-.3-.5-1.5.1-3 0 0 .9-.3 3 1a10.3 10.3 0 0 1 5.4 0c2.1-1.3 3-1 3-1 .6 1.5.2 2.7.1 3a4.2 4.2 0 0 1 1.1 3c0 4.2-2.6 5.1-5 5.4a2.2 2.2 0 0 1 .6 1.6v2.4c0 .3.2.6.7.5A10 10 0 0 0 12 2z" />
             </svg>
           </a>
-
           <a href="https://gitlab.wikimedia.org/alchimista" target="_blank" rel="noopener" aria-label="GitLab">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M12 22l10-7-4-12-3 8h-6l-3-8-4 12z" />
             </svg>
           </a>
-
           <a href="https://pt.wikipedia.org/wiki/Usu%C3%A1rio:Alchimista" target="_blank" rel="noopener" aria-label="Wikipedia">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="10" r="7" />
