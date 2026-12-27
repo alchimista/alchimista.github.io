@@ -694,3 +694,108 @@ img {
 	background: #8F4B5D;
 	color: #fff;
 }
+/* introdução do blog */
+.blog-intro {
+	margin: -15px 0 32px 0;
+	color: var(--color-muted);
+	font-style: italic;
+}
+
+/* lista de posts limpa */
+.post-list {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+}
+
+.post-row {
+	display: grid;
+	grid-template-columns: 120px 1fr;
+	gap: 1rem;
+	align-items: baseline;
+	padding-bottom: 0.65rem;
+	border-bottom: 1px solid #f0f0f0;
+}
+
+.post-date {
+	font-size: 0.85rem;
+	color: var(--color-muted);
+	text-align: right;
+	white-space: nowrap;
+}
+
+.post-title {
+	text-decoration: none;
+	color: var(--color-accent);
+}
+
+.post-title:hover {
+	text-decoration: underline;
+	color: var(--color-accent-hover);
+}
+
+.post-author {
+	font-size: 0.85rem;
+	color: var(--color-muted);
+}
+
+/* menu superior mais limpo */
+div.header a,
+div.navigation a {
+	text-decoration: none;
+}
+
+div.header a:hover,
+div.navigation a:hover {
+	text-decoration: underline;
+}
+
+.pagination .disabled {
+	color: #bbb;
+}
+
+/* mobile */
+@media (max-width: 600px) {
+	.post-row {
+		grid-template-columns: 1fr;
+		gap: 0.15rem;
+	}
+
+	.post-date {
+		text-align: left;
+	}
+}
+.post-row {
+	display: grid;
+	grid-template-columns: 95px 34px 1fr;
+	gap: 0.75rem;
+	align-items: baseline;
+	padding-bottom: 0.65rem;
+	border-bottom: 1px solid #f0f0f0;
+}
+
+.lang-badge {
+	display: inline-block;
+	text-align: center;
+	font-size: 0.68rem;
+	font-family: var(--font-sans);
+	font-weight: 600;
+	color: var(--color-muted);
+	border: 1px solid var(--color-border);
+	border-radius: 4px;
+	padding: 0 0.25rem;
+	line-height: 1.5;
+	letter-spacing: 0.03em;
+}
+
+/* mobile */
+@media (max-width: 600px) {
+	.post-row {
+		grid-template-columns: auto auto 1fr;
+		gap: 0.35rem 0.5rem;
+	}
+
+	.post-info {
+		grid-column: 1 / -1;
+	}
+}
