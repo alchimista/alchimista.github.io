@@ -1109,3 +1109,9 @@ div.body .pd-card h3 img,
 		grid-template-columns: 1fr;
 	}
 }
+
+.post-summary {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
