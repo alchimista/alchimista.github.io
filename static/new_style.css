@@ -799,3 +799,248 @@ div.navigation a:hover {
 		grid-column: 1 / -1;
 	}
 }
+
+/* ==========================================================================
+   Creative Commons / Open Culture Guides (Global Styles)
+   ========================================================================== */
+.cc-guide,
+.cc-collections-guide {
+	line-height: 1.7;
+	color: #2c3e50;
+}
+
+.intro-section {
+	background: #f8f9fa;
+	padding: 2rem;
+	border-radius: 8px;
+	margin: 1.5rem 0 2rem;
+}
+
+.intro-section p {
+	font-size: 1.05rem;
+	margin-bottom: 1rem;
+}
+
+.intro-section ul {
+	margin: 1rem 0 0 1.5rem;
+}
+
+.intro-section li,
+.content-box li,
+.institutional-card li,
+.footer-license li {
+	margin-bottom: 0.55rem;
+}
+
+.section-title {
+	font-size: 1.9rem;
+	color: #2c3e50;
+	margin: 2.5rem 0 1.25rem;
+	padding-bottom: 0.45rem;
+	border-bottom: 2px solid #e0e0e0;
+}
+
+.subsection-title {
+	font-size: 1.35rem;
+	color: #495057;
+	margin: 1.75rem 0 0.85rem;
+}
+
+.definition {
+	background: #ffffff;
+	border-left: 4px solid #667eea;
+	padding: 1.25rem 1.5rem;
+	margin: 1.5rem 0;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.definition p {
+	margin: 0;
+	font-size: 1.02rem;
+}
+
+.content-box {
+	background: #f8f9fa;
+	padding: 1.25rem 1.5rem;
+	border-radius: 6px;
+	margin: 1.5rem 0;
+}
+
+.content-box h4 {
+	margin: 0 0 0.75rem;
+	color: #495057;
+}
+
+.important-note {
+	background: #fff3cd;
+	border-left: 4px solid #ffc107;
+	padding: 1.25rem 1.5rem;
+	margin: 1.5rem 0;
+}
+
+.important-note strong {
+	color: #856404;
+}
+
+.critical-note {
+	background: #f8d7da;
+	border-left: 4px solid #dc3545;
+	padding: 1.25rem 1.5rem;
+	margin: 1.5rem 0;
+}
+
+.critical-note strong {
+	color: #721c24;
+}
+
+/* Grids */
+.layer-grid,
+.element-grid,
+.license-grid,
+.pd-grid,
+.institutional-grid,
+.collection-grid {
+	display: grid;
+	gap: 1.5rem;
+	margin: 1.75rem 0;
+}
+
+.layer-grid {
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.element-grid {
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.license-grid {
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.pd-grid,
+.collection-grid {
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.institutional-grid {
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* Cards */
+.layer-card,
+.license-card,
+.pd-card,
+.collection-item {
+	background: #ffffff;
+	border: 1px solid #dee2e6;
+	border-radius: 8px;
+	padding: 1.5rem;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.element-card,
+.institutional-card {
+	background: #f8f9fa;
+	border-left: 4px solid #667eea;
+	padding: 1.5rem;
+	border-radius: 6px;
+}
+
+.layer-card h3,
+.element-card h3,
+.institutional-card h3,
+.collection-item h3 {
+	color: #2c3e50;
+	margin: 0 0 0.75rem;
+	font-size: 1.2rem;
+}
+
+.collection-item img {
+	width: 100%;
+	height: auto;
+	border-radius: 6px;
+	margin-bottom: 1rem;
+}
+
+.collection-item p {
+	color: #6c757d;
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
+
+.license-title,
+.pd-card h3 {
+	font-size: 1.25rem;
+	font-weight: 600;
+	color: #2c3e50;
+	margin: 0 0 0.5rem;
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.pd-card h3 {
+	padding-bottom: 0.75rem;
+	border-bottom: 2px solid #e9ecef;
+}
+
+.license-subtitle {
+	color: #6c757d;
+	font-size: 0.92rem;
+	margin: 0 0 0.85rem;
+}
+
+.license-badge-cc {
+	display: inline-block;
+	background: #667eea;
+	color: #ffffff;
+	padding: 0.35rem 0.9rem;
+	border-radius: 4px;
+	font-size: 0.85rem;
+	margin: 0.5rem 0;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+}
+
+.license-badge-img,
+.pd-badge-img,
+.cc-icon-row img {
+	height: 31px;
+	width: auto;
+	margin: 0;
+	display: inline-block;
+}
+
+.pd-badge {
+	display: inline-block;
+	background: #e7f3ff;
+	color: #0066cc;
+	padding: 0.35rem 0.85rem;
+	border-radius: 4px;
+	font-weight: 600;
+	font-size: 0.85rem;
+	margin: 0.5rem 0 1rem;
+}
+
+.attribution {
+	font-size: 0.85rem;
+	color: #6c757d;
+	margin-top: 1rem;
+	padding-top: 0.85rem;
+	border-top: 1px solid #e9ecef;
+	line-height: 1.5;
+}
+
+.license-info {
+	background: #e7f3ff;
+	padding: 1.25rem 1.5rem;
+	border-radius: 6px;
+	margin: 1.75rem 0;
+}
+
+.comparison-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 1.75rem 0;
+	background: #ffffff;
+	box-shadow: 0 1px 3px rgba(0, 0
